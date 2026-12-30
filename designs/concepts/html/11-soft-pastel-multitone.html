@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>11 — Soft-Pastel Multi-Tone Tech | Arthtech Supports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --navy: #10234B;
+      --blue: #1769E8;
+      --cyan: #06B6D4;
+      --sky: #EFF6FF;
+      --aqua: #ECFEFF;
+      --lav: #F5F3FF;
+      --peri: #EEF2FF;
+      --muted: #52627C;
+      --line: #E2ECF8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--white); color: var(--navy); width: 1440px; margin: 0 auto; -webkit-font-smoothing: antialiased; }
+    .pj { font-family: 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.025em; }
+    img { display: block; max-width: 100%; }
+    .container { width: 1200px; margin: 0 auto; }
+
+    header { height: 78px; background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); display: flex; align-items: center; }
+    .nav { width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16.5px; }
+    .nav-links { list-style: none; display: flex; gap: 28px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .nav-links .active { color: var(--blue); font-weight: 700; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 24px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .btn-blue { background: linear-gradient(95deg, #1769E8, #06B6D4); color: #FFF; box-shadow: 0 12px 24px -10px rgba(23,105,232,0.5); }
+    .btn-white { background: #FFF; color: var(--navy); border: 1.5px solid #CBD9EE; }
+
+    /* Hero multi-pastel wash */
+    .hero {
+      padding: 64px 0 92px;
+      background:
+        radial-gradient(600px 420px at 80% 34%, rgba(167,139,250,0.16), transparent 65%),
+        radial-gradient(560px 400px at 66% 72%, rgba(6,182,212,0.15), transparent 65%),
+        radial-gradient(520px 380px at 14% 18%, rgba(23,105,232,0.1), transparent 65%),
+        linear-gradient(180deg, #F8FBFF 0%, #EEF4FF 100%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 48px; align-items: center; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; background: #FFF; color: var(--blue); border: 1px solid #C7DCFA; padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+    .hero h1 { font-size: 52px; line-height: 1.1; font-weight: 800; }
+    .hero p { font-size: 17px; color: var(--muted); line-height: 1.65; margin-top: 18px; max-width: 475px; }
+    .hero-cta { display: flex; gap: 14px; margin-top: 28px; }
+    .hero-visual { border-radius: 28px; overflow: hidden; height: 375px; background: #FFF; border: 4px solid #FFF; box-shadow: 0 30px 64px -24px rgba(23,105,232,0.25); }
+    .hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Trust strip */
+    .trust { margin-top: -46px; position: relative; z-index: 10; }
+    .trust-card { background: #FFF; border: 1px solid var(--line); border-radius: 22px; padding: 26px 18px; display: grid; grid-template-columns: repeat(4, 1fr); box-shadow: 0 16px 38px -18px rgba(16,35,75,0.12); }
+    .ti { display: flex; align-items: center; justify-content: center; gap: 12px; }
+    .ti + .ti { border-left: 1px solid var(--line); }
+    .ti-ico { width: 46px; height: 46px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+    .c1 { background: var(--sky); color: var(--blue); }
+    .c2 { background: var(--aqua); color: #0891B2; }
+    .c3 { background: var(--lav); color: #7C3AED; }
+    .c4 { background: var(--peri); color: #4338CA; }
+    .ti strong { display: block; font-size: 22px; font-weight: 800; line-height: 1.1; }
+    .ti span { font-size: 13px; color: var(--muted); }
+
+    .section { padding: 78px 0; }
+    .head { text-align: center; margin-bottom: 42px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; display: block; }
+    .title { font-size: 38px; font-weight: 800; line-height: 1.15; }
+
+    /* Color-coded Pastel 4-card services */
+    .svc-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .ps-card { border-radius: 24px; padding: 30px 24px; border: 1px solid rgba(16,35,75,0.06); }
+    .ps-sky { background: var(--sky); }
+    .ps-aqua { background: var(--aqua); }
+    .ps-lav { background: var(--lav); }
+    .ps-peri { background: var(--peri); }
+    .ps-ico { width: 54px; height: 54px; border-radius: 16px; background: #FFF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; margin-bottom: 20px; box-shadow: 0 8px 20px -10px rgba(16,35,75,0.14); }
+    .ps-card h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
+    .ps-card p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+
+    /* Why split */
+    .why-grid { display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 52px; align-items: center; }
+    .val-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .v-card { background: #FFF; border: 1px solid var(--line); border-radius: 20px; padding: 24px; box-shadow: 0 10px 26px -18px rgba(16,35,75,0.1); }
+    .v-card strong { display: block; font-size: 17px; margin: 12px 0 4px; }
+    .v-card span { font-size: 13.5px; color: var(--muted); }
+
+    /* Work */
+    .work-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .w-card { background: #FFF; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: 0 10px 26px -16px rgba(16,35,75,0.1); }
+    .w-card img { width: 100%; height: 220px; object-fit: cover; }
+    .w-body { padding: 20px; }
+    .p-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .w-body h3 { font-size: 18.5px; font-weight: 700; }
+
+    /* Process */
+    .proc-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; position: relative; }
+    .proc-4::before { content: ""; position: absolute; top: 31px; left: 10%; right: 10%; height: 4px; border-radius: 99px; background: linear-gradient(90deg, #93C5FD, #67E8F9, #C4B5FD, #A5B4FC); }
+    .pn { position: relative; z-index: 1; }
+    .pc { width: 62px; height: 62px; border-radius: 99px; margin: 0 auto 14px; background: #FFF; border: 3px solid var(--blue); color: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; }
+    .pn:nth-child(2) .pc { border-color: #06B6D4; color: #0891B2; }
+    .pn:nth-child(3) .pc { border-color: #8B5CF6; color: #7C3AED; }
+    .pn:nth-child(4) .pc { border-color: #4F46E5; color: #4338CA; }
+
+    /* Testimonials */
+    .peri-band { background: var(--peri); }
+    .t-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .t-card { background: #FFF; border: 1px solid #DCE2F7; border-radius: 22px; padding: 28px; display: flex; gap: 16px; }
+    .t-card img { width: 56px; height: 56px; border-radius: 99px; object-fit: cover; object-position: top; flex-shrink: 0; }
+    .t-card blockquote { font-size: 15px; line-height: 1.6; }
+    .t-card strong { display: block; margin-top: 10px; font-size: 14px; }
+    .t-card span { font-size: 12.5px; color: var(--muted); }
+
+    /* Blog */
+    .b-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .b-card { background: #FFF; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+    .b-card img { width: 100%; height: 180px; object-fit: cover; }
+    .b-body { padding: 18px; }
+    .b-body h4 { font-size: 16px; font-weight: 700; margin-bottom: 10px; line-height: 1.38; }
+    .b-body span { font-size: 12.5px; color: var(--blue); font-weight: 700; }
+
+    /* CTA */
+    .cta-box { background: linear-gradient(98deg, #1769E8 0%, #06B6D4 100%); border-radius: 26px; padding: 50px 58px; color: #FFF; display: flex; justify-content: space-between; align-items: center; }
+    .cta-box h2 { font-size: 34px; font-weight: 800; }
+    .cta-box p { opacity: 0.9; font-size: 16px; margin-top: 6px; }
+
+    footer { background: linear-gradient(180deg, #F6FAFF 0%, #EEF4FF 100%); border-top: 1px solid var(--line); padding: 56px 0 0; margin-top: 68px; }
+    .f-grid { display: grid; grid-template-columns: 1.4fr 0.85fr 1fr 1.15fr; gap: 40px; padding-bottom: 40px; }
+    footer h4 { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+    footer ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: var(--muted); }
+    .f-bot { border-top: 1px solid #D9E5F5; padding: 18px 0; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <svg width="32" height="30" viewBox="0 0 44 40" fill="none">
+          <defs>
+            <linearGradient id="p1" x1="4" y1="36" x2="26" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#1769E8"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+            <linearGradient id="p2" x1="22" y1="6" x2="40" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#06B6D4"/><stop offset="1" stop-color="#1769E8"/></linearGradient>
+          </defs>
+          <path d="M16.2 3.2C17.4 0.8 20.6 0.8 21.8 3.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L19 25.6L13.5 37.4C12.9 38.7 11.6 39.5 10.2 39.5H3.4C1 39.5 -0.6 37 0.5 34.8L16.2 3.2Z" fill="url(#p1)"/>
+          <path d="M22.2 4.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L16.8 20.9L22.2 4.2Z" fill="url(#p2)"/>
+          <path d="M12.2 26.5H25.8L22.4 19.6H15.6L12.2 26.5Z" fill="#FFF"/>
+        </svg>
+        Arthtech Supports
+      </div>
+      <ul class="nav-links"><li class="active">Home</li><li>About</li><li>Services ▾</li><li>Portfolio</li><li>Internship</li><li>Career</li><li>Blog</li><li>Contact</li></ul>
+      <a class="btn btn-blue" style="height:40px;padding:0 20px;font-size:13.5px" href="#">Get a Quote →</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">✦ Modern Digital Solutions Studio</span>
+        <h1 class="pj">Build Digital Products That Move Your Business Forward</h1>
+        <p>We specialize in Web Development, Mobile Apps, UI/UX Design, and Digital Marketing—delivered with luminous polish and enterprise speed.</p>
+        <div class="hero-cta">
+          <a class="btn btn-blue" href="#">Start a Project →</a>
+          <a class="btn btn-white" href="#">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-visual"><img src="../../../public/images/hero-illustration.jpg" alt="Multi-device showcase" /></div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="container">
+      <div class="trust-card">
+        <div class="ti"><div class="ti-ico c1">8+</div><div><strong>Years</strong><span>Experience</span></div></div>
+        <div class="ti"><div class="ti-ico c2">10K</div><div><strong>Projects</strong><span>Delivered</span></div></div>
+        <div class="ti"><div class="ti-ico c3">◎</div><div><strong>Global</strong><span>Clients</span></div></div>
+        <div class="ti"><div class="ti-ico c4">✓</div><div><strong>24/7</strong><span>Full Delivery</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Our Services</span><h2 class="title pj">What We Offer</h2></div>
+      <div class="svc-4">
+        <div class="ps-card ps-sky"><div class="ps-ico" style="color:#1769E8">&lt;/&gt;</div><h3>Web Development</h3><p>Modern and scalable web solutions tailored to your business needs.</p></div>
+        <div class="ps-card ps-aqua"><div class="ps-ico" style="color:#0891B2">□</div><h3>Mobile Apps</h3><p>High-performance mobile apps engineered for Android &amp; iOS.</p></div>
+        <div class="ps-card ps-lav"><div class="ps-ico" style="color:#7C3AED">◈</div><h3>UI/UX Design</h3><p>Engaging and intuitive product designs that delight users.</p></div>
+        <div class="ps-card ps-peri"><div class="ps-ico" style="color:#4338CA">↗</div><h3>Digital Marketing</h3><p>Grow your brand with measurable, result-driven strategies.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#F8FAFF">
+    <div class="container why-grid">
+      <div>
+        <span class="eyebrow">Why Choose Us</span>
+        <h2 class="title pj">Why Choose Arthtech Supports?</h2>
+        <p style="font-size:16px;color:var(--muted);margin:14px 0 26px">We combine technology, creativity, and commitment to deliver the best for your business.</p>
+        <a class="btn btn-blue" href="#">Know More →</a>
+      </div>
+      <div class="val-grid">
+        <div class="v-card"><div class="ti-ico c1">✦</div><strong>Innovative Solutions</strong><span>Future-ready engineering &amp; UX</span></div>
+        <div class="v-card"><div class="ti-ico c2">◉</div><strong>Dedicated Team</strong><span>Experienced designers &amp; devs</span></div>
+        <div class="v-card"><div class="ti-ico c3">⚡</div><strong>On-Time Delivery</strong><span>Predictable sprint schedules</span></div>
+        <div class="v-card"><div class="ti-ico c4">☎</div><strong>24/7 Support</strong><span>Proactive care post-launch</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Our Work</span><h2 class="title pj">Selected Work</h2></div>
+      <div class="work-3">
+        <div class="w-card"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="E-Commerce" /><div class="w-body"><span class="p-badge c1">WEB DEV</span><h3>E-Commerce Platform</h3></div></div>
+        <div class="w-card"><img src="../../../public/images/portfolio-fitness.jpg" alt="Fitness App" /><div class="w-body"><span class="p-badge c2">MOBILE APP</span><h3>Fitness Mobile App</h3></div></div>
+        <div class="w-card"><img src="../../../public/images/portfolio-dashboard.jpg" alt="Dashboard" /><div class="w-body"><span class="p-badge c3">UI/UX DESIGN</span><h3>Analytics Dashboard</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Our Process</span><h2 class="title pj">Our Working Process</h2></div>
+      <div class="proc-4">
+        <div class="pn"><div class="pc">1</div><h4>Discover</h4><p style="font-size:13.5px;color:var(--muted)">Understand goals</p></div>
+        <div class="pn"><div class="pc">2</div><h4>Design</h4><p style="font-size:13.5px;color:var(--muted)">Plan and create</p></div>
+        <div class="pn"><div class="pc">3</div><h4>Develop</h4><p style="font-size:13.5px;color:var(--muted)">Build with care</p></div>
+        <div class="pn"><div class="pc">4</div><h4>Deliver</h4><p style="font-size:13.5px;color:var(--muted)">Launch &amp; support</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section peri-band">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Testimonials</span><h2 class="title pj">What Our Clients Say</h2></div>
+      <div class="t-2">
+        <div class="t-card"><img src="../../../public/images/avatar-rahul.jpg" alt="Rahul" /><div><blockquote>“Arthtech Supports delivered our project on time with exceptional quality. Highly recommended!”</blockquote><strong>Rahul Sharma</strong><span>CEO</span></div></div>
+        <div class="t-card"><img src="../../../public/images/avatar-priya.jpg" alt="Priya" /><div><blockquote>“Professional team, great communication and outstanding results. A pleasure to work with!”</blockquote><strong>Priya Mehta</strong><span>Product Manager</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Latest Insights</span><h2 class="title pj">Our Latest Articles</h2></div>
+      <div class="b-3">
+        <div class="b-card"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="Blog 1" /><div class="b-body"><h4>Top 10 Web Development Trends in 2026</h4><span>Read More →</span></div></div>
+        <div class="b-card"><img src="../../../public/images/portfolio-fitness.jpg" alt="Blog 2" /><div class="b-body"><h4>Why Mobile Apps Are Essential for Businesses</h4><span>Read More →</span></div></div>
+        <div class="b-card"><img src="../../../public/images/blog-workspace.jpg" alt="Blog 3" /><div class="b-body"><h4>UI/UX Tips to Improve User Engagement</h4><span>Read More →</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cta-box">
+      <div><h2 class="pj">Have a Project in Mind?</h2><p>Let’s turn your ideas into reality. Get in touch with us today!</p></div>
+      <a class="btn" style="background:#FFF;color:var(--blue)" href="#">Contact Us →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="f-grid">
+        <div><div class="brand" style="margin-bottom:12px">Arthtech Supports</div><p style="font-size:14px;color:var(--muted);max-width:260px">Building innovative digital solutions for a better tomorrow.</p></div>
+        <div><h4>Quick Links</h4><ul><li>Home</li><li>About</li><li>Services</li><li>Blog</li><li>Contact</li></ul></div>
+        <div><h4>Our Services</h4><ul><li>Web Development</li><li>Mobile App Development</li><li>UI/UX Design</li><li>Digital Marketing</li></ul></div>
+        <div><h4>Get in Touch</h4><ul><li>info@arthtechsupports.com</li><li>+91 70829 62689</li><li>Phase-8, Sector 73, Mohali, Punjab 160071</li></ul></div>
+      </div>
+      <div class="f-bot"><span>© 2026 Arthtech Supports. All rights reserved.</span><span>Privacy Policy | Terms &amp; Conditions | Disclaimer</span></div>
+    </div>
+  </footer>
+</body>
+</html>

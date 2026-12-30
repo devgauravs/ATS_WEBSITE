@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>09 — Bright Creative Product Agency | Arthtech Supports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFEFC;
+      --cream: #FDF6F2;
+      --sky: #F0F5FF;
+      --navy: #111D3B;
+      --blue: #1769E8;
+      --peach: #FB923C;
+      --peach-soft: #FFF1E6;
+      --muted: #526079;
+      --line: #EBE6E0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--navy); width: 1440px; margin: 0 auto; -webkit-font-smoothing: antialiased; }
+    .sora { font-family: 'Sora', sans-serif; letter-spacing: -0.03em; }
+    img { display: block; max-width: 100%; }
+    .container { width: 1200px; margin: 0 auto; }
+
+    header { height: 78px; background: rgba(255,254,252,0.95); border-bottom: 1px solid var(--line); display: flex; align-items: center; }
+    .nav { width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16.5px; }
+    .nav-links { list-style: none; display: flex; gap: 28px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .nav-links .active { color: var(--blue); font-weight: 700; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 24px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .btn-blue { background: var(--blue); color: #FFF; box-shadow: 0 12px 24px -10px rgba(23,105,232,0.5); }
+    .btn-soft { background: #FFF; color: var(--navy); border: 1.5px solid #D9D2C8; }
+
+    /* Hero warm + cool pastel orbs */
+    .hero {
+      padding: 66px 0 88px; position: relative; overflow: hidden;
+      background:
+        radial-gradient(600px 420px at 84% 32%, rgba(251,146,60,0.14), transparent 70%),
+        radial-gradient(620px 420px at 66% 70%, rgba(23,105,232,0.12), transparent 70%),
+        linear-gradient(180deg, #FFFEFC 0%, #FDF6F2 100%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 50px; align-items: center; }
+    .tag { display: inline-flex; align-items: center; gap: 8px; background: var(--peach-soft); color: #C2410C; border: 1px solid #FED7AA; padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+    .hero h1 { font-size: 50px; line-height: 1.1; font-weight: 800; }
+    .hero h1 span { color: var(--blue); }
+    .hero p { font-size: 16.5px; color: var(--muted); line-height: 1.65; margin-top: 18px; max-width: 470px; }
+    .hero-cta { display: flex; gap: 14px; margin-top: 28px; }
+
+    /* Floating Screen Collage */
+    .screens { position: relative; height: 420px; }
+    .scr-1 { position: absolute; top: 0; right: 0; width: 410px; height: 270px; border-radius: 22px; overflow: hidden; border: 4px solid #FFF; box-shadow: 0 28px 60px -22px rgba(17,29,59,0.2); }
+    .scr-2 { position: absolute; bottom: 0; left: 0; width: 270px; height: 220px; border-radius: 22px; overflow: hidden; border: 4px solid #FFF; box-shadow: 0 24px 54px -20px rgba(23,105,232,0.22); }
+    .scr-1 img, .scr-2 img { width: 100%; height: 100%; object-fit: cover; }
+    .scr-chip { position: absolute; bottom: 26px; right: 20px; background: #FFF; border: 1px solid var(--line); border-radius: 16px; padding: 14px 20px; box-shadow: 0 18px 36px -14px rgba(17,29,59,0.14); }
+    .scr-chip strong { display: block; font-size: 20px; color: var(--blue); }
+    .scr-chip span { font-size: 12px; color: var(--muted); }
+
+    .trust { margin-top: -42px; position: relative; z-index: 10; }
+    .trust-strip { background: #FFF; border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; box-shadow: 0 14px 36px -18px rgba(17,29,59,0.12); }
+    .trust-strip div + div { border-left: 1px solid var(--line); }
+    .trust-strip strong { display: block; font-size: 24px; font-weight: 800; }
+    .trust-strip span { font-size: 13px; color: var(--muted); }
+
+    .section { padding: 78px 0; }
+    .sky-bg { background: var(--sky); }
+    .head { text-align: center; margin-bottom: 42px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #EA580C; margin-bottom: 8px; display: block; }
+    .title { font-size: 38px; font-weight: 800; line-height: 1.15; }
+
+    /* Asymmetric 2x2 Illustrated Services */
+    .svc-row { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 22px; margin-bottom: 22px; }
+    .svc-row.rev { grid-template-columns: 0.8fr 1.2fr; margin-bottom: 0; }
+    .s-card { background: #FFF; border: 1px solid var(--line); border-radius: 24px; padding: 30px; display: flex; justify-content: space-between; align-items: center; gap: 24px; box-shadow: 0 10px 28px -18px rgba(17,29,59,0.12); }
+    .s-card.cream { background: var(--cream); }
+    .s-card.sky { background: var(--sky); border-color: #D7E5FF; }
+    .s-ico { width: 52px; height: 52px; border-radius: 16px; background: var(--sky); color: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; margin-bottom: 16px; }
+    .s-ico.peach { background: var(--peach-soft); color: #EA580C; }
+    .s-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    .s-card p { font-size: 14.5px; color: var(--muted); max-width: 300px; }
+    .s-img { width: 220px; height: 155px; border-radius: 16px; overflow: hidden; border: 3px solid #FFF; flex-shrink: 0; }
+    .s-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Why split */
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .why-img { border-radius: 26px; overflow: hidden; height: 340px; border: 5px solid #FFF; box-shadow: 0 24px 56px -22px rgba(17,29,59,0.18); }
+    .why-img img { width: 100%; height: 100%; object-fit: cover; }
+    .check-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 24px 0; }
+    .ck { background: #FFF; border: 1px solid #D7E5FF; border-radius: 14px; padding: 14px 16px; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .ck i { font-style: normal; width: 24px; height: 24px; border-radius: 99px; background: var(--peach-soft); color: #EA580C; display: flex; align-items: center; justify-content: center; }
+
+    /* 1 Wide + 2 Work */
+    .w-wide { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 26px; background: #FFF; border: 1px solid var(--line); border-radius: 24px; padding: 18px; margin-bottom: 24px; align-items: center; }
+    .w-wide img { width: 100%; height: 300px; border-radius: 16px; object-fit: cover; }
+    .w-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .wp { background: #FFF; border: 1px solid var(--line); border-radius: 24px; padding: 16px; }
+    .wp img { width: 100%; height: 240px; border-radius: 16px; object-fit: cover; margin-bottom: 14px; }
+    .wp-meta { display: flex; justify-content: space-between; align-items: center; padding: 0 6px 4px; }
+    .badge-p { font-size: 11px; font-weight: 700; background: var(--peach-soft); color: #C2410C; padding: 4px 10px; border-radius: 999px; }
+    .badge-b { font-size: 11px; font-weight: 700; background: var(--sky); color: var(--blue); padding: 4px 10px; border-radius: 999px; }
+
+    /* Process */
+    .proc-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; text-align: center; position: relative; }
+    .proc-4::before { content: ""; position: absolute; top: 32px; left: 10%; right: 10%; border-top: 2px dashed #CBD5E1; }
+    .pn { position: relative; z-index: 1; }
+    .pc { width: 64px; height: 64px; border-radius: 99px; margin: 0 auto 14px; background: #FFF; border: 3px solid var(--blue); color: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; }
+    .pn:nth-child(even) .pc { border-color: var(--peach); color: #EA580C; }
+
+    /* Staggered Testimonials */
+    .t-stagger { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .t-card { background: #FFF; border: 1px solid var(--line); border-radius: 22px; padding: 28px; display: flex; gap: 16px; box-shadow: 0 12px 30px -18px rgba(17,29,59,0.12); }
+    .t-card.shift { margin-top: 28px; }
+    .t-card img { width: 56px; height: 56px; border-radius: 99px; object-fit: cover; object-position: top; flex-shrink: 0; }
+    .t-card blockquote { font-size: 15px; line-height: 1.6; }
+
+    /* Blog */
+    .b-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .b-card { background: #FFF; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+    .b-card img { width: 100%; height: 185px; object-fit: cover; }
+    .b-body { padding: 18px; }
+    .b-body h4 { font-size: 16px; font-weight: 700; margin-bottom: 10px; line-height: 1.38; }
+    .b-body span { font-size: 12.5px; color: var(--blue); font-weight: 700; }
+
+    /* Pastel Warm+Cool CTA */
+    .cta-warm {
+      background: linear-gradient(105deg, #FFF1E6 0%, #FFFFFF 48%, #E8F2FF 100%);
+      border: 1.5px solid #FED7AA; border-radius: 28px; padding: 52px 60px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .cta-warm h2 { font-size: 34px; font-weight: 800; color: var(--navy); }
+    .cta-warm p { color: var(--muted); font-size: 16px; margin-top: 6px; }
+
+    footer { background: #F9FAFC; border-top: 1px solid var(--line); padding: 56px 0 0; margin-top: 72px; }
+    .f-grid { display: grid; grid-template-columns: 1.4fr 0.85fr 1fr 1.15fr; gap: 40px; padding-bottom: 40px; }
+    footer h4 { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+    footer ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: var(--muted); }
+    .f-bot { border-top: 1px solid var(--line); padding: 18px 0; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <svg width="32" height="30" viewBox="0 0 44 40" fill="none">
+          <path d="M16.2 3.2C17.4 0.8 20.6 0.8 21.8 3.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L19 25.6L13.5 37.4C12.9 38.7 11.6 39.5 10.2 39.5H3.4C1 39.5 -0.6 37 0.5 34.8L16.2 3.2Z" fill="#1769E8"/>
+          <path d="M22.2 4.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L16.8 20.9L22.2 4.2Z" fill="#FB923C"/>
+          <path d="M12.2 26.5H25.8L22.4 19.6H15.6L12.2 26.5Z" fill="#FFF"/>
+        </svg>
+        Arthtech Supports
+      </div>
+      <ul class="nav-links"><li class="active">Home</li><li>About</li><li>Services ▾</li><li>Portfolio</li><li>Internship</li><li>Careers</li><li>Blog</li><li>Contact</li></ul>
+      <a class="btn btn-blue" style="height:40px;padding:0 20px;font-size:13.5px" href="#">Get a Quote →</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">✦ Creative Engineering Agency</span>
+        <h1 class="sora">Turning Ambitious Ideas Into <span>Remarkable</span> Digital Products</h1>
+        <p>We unite bold UI/UX craft, modern web &amp; mobile engineering, and growth marketing to help startups and brands stand out.</p>
+        <div class="hero-cta">
+          <a class="btn btn-blue" href="#">Start a Project →</a>
+          <a class="btn btn-soft" href="#">Explore Services</a>
+        </div>
+      </div>
+      <div class="screens">
+        <div class="scr-1"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="E-Commerce" /></div>
+        <div class="scr-2"><img src="../../../public/images/portfolio-fitness.jpg" alt="Fitness App" /></div>
+        <div class="scr-chip"><strong class="sora">10K+</strong><span>Launched Products</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="container">
+      <div class="trust-strip">
+        <div><strong class="sora">8+</strong><span>Years Experience</span></div>
+        <div><strong class="sora">10K+</strong><span>Projects Delivered</span></div>
+        <div><strong class="sora">Global</strong><span>Clients Worldwide</span></div>
+        <div><strong class="sora">24/7</strong><span>End-to-End Support</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">What We Offer</span><h2 class="title sora">Crafted Services for Modern Brands</h2></div>
+      <div class="svc-row">
+        <div class="s-card sky"><div><div class="s-ico">&lt;/&gt;</div><h3>Web Development</h3><p>High-converting websites, SaaS platforms, and custom web apps engineered to scale.</p></div><div class="s-img"><img src="../../../public/images/portfolio-dashboard.jpg" alt="Web" /></div></div>
+        <div class="s-card cream"><div><div class="s-ico peach">□</div><h3>Mobile Apps</h3><p>Delightful iOS &amp; Android apps with smooth native feel.</p></div></div>
+      </div>
+      <div class="svc-row rev">
+        <div class="s-card cream"><div><div class="s-ico peach">↗</div><h3>Digital Marketing</h3><p>SEO, paid growth, and brand storytelling with measurable ROI.</p></div></div>
+        <div class="s-card sky"><div><div class="s-ico">◈</div><h3>UI/UX Design</h3><p>Playful yet disciplined product design systems and interactive prototypes.</p></div><div class="s-img"><img src="../../../public/images/blog-workspace.jpg" alt="Design" /></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sky-bg">
+    <div class="container why-grid">
+      <div class="why-img"><img src="../../../public/images/team-collab.jpg" alt="Team" /></div>
+      <div>
+        <span class="eyebrow" style="color:var(--blue)">Why Choose Us</span>
+        <h2 class="title sora">Small-Team Care, Enterprise-Grade Output</h2>
+        <p style="font-size:15.5px;color:var(--muted);margin-top:12px">Arthtech Supports pairs energetic creativity with disciplined software delivery so you ship faster without sacrificing craft.</p>
+        <div class="check-2">
+          <div class="ck"><i>✓</i>Innovative Solutions</div>
+          <div class="ck"><i>✓</i>Dedicated Team</div>
+          <div class="ck"><i>✓</i>On-Time Delivery</div>
+          <div class="ck"><i>✓</i>24/7 Support</div>
+        </div>
+        <a class="btn btn-blue" href="#">Know More →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Selected Work</span><h2 class="title sora">Featured Projects</h2></div>
+      <div class="w-wide">
+        <img src="../../../public/images/portfolio-ecommerce.jpg" alt="E-Commerce" />
+        <div style="padding:12px 24px">
+          <span class="badge-b">WEB DEVELOPMENT</span>
+          <h3 class="sora" style="font-size:30px;margin:12px 0">E-Commerce Platform</h3>
+          <p style="color:var(--muted);font-size:15px;margin-bottom:22px">Fast, responsive storefront engineered for effortless mobile checkout and growth.</p>
+          <a class="btn btn-blue" href="#">View Project →</a>
+        </div>
+      </div>
+      <div class="w-pair">
+        <div class="wp"><img src="../../../public/images/portfolio-fitness.jpg" alt="Fitness App" /><div class="wp-meta"><div><strong>Fitness Mobile App</strong></div><span class="badge-p">MOBILE APP</span></div></div>
+        <div class="wp"><img src="../../../public/images/portfolio-dashboard.jpg" alt="Analytics Dashboard" /><div class="wp-meta"><div><strong>Analytics Dashboard</strong></div><span class="badge-b">UI/UX DESIGN</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Working Process</span><h2 class="title sora">How Ideas Become Reality</h2></div>
+      <div class="proc-4">
+        <div class="pn"><div class="pc">01</div><h4>Discover</h4><p style="font-size:13.5px;color:var(--muted)">Understand goals</p></div>
+        <div class="pn"><div class="pc">02</div><h4>Design</h4><p style="font-size:13.5px;color:var(--muted)">Plan &amp; prototype</p></div>
+        <div class="pn"><div class="pc">03</div><h4>Develop</h4><p style="font-size:13.5px;color:var(--muted)">Build cleanly</p></div>
+        <div class="pn"><div class="pc">04</div><h4>Deliver</h4><p style="font-size:13.5px;color:var(--muted)">Launch &amp; support</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Testimonials</span><h2 class="title sora">What Our Clients Say</h2></div>
+      <div class="t-stagger">
+        <div class="t-card"><img src="../../../public/images/avatar-rahul.jpg" alt="Rahul" /><div><blockquote>“Arthtech Supports delivered our project on time with exceptional quality. Highly recommended!”</blockquote><strong style="display:block;margin-top:10px;font-size:14px">Rahul Sharma · CEO</strong></div></div>
+        <div class="t-card shift"><img src="../../../public/images/avatar-priya.jpg" alt="Priya" /><div><blockquote>“Professional team, great communication and outstanding results. A pleasure to work with!”</blockquote><strong style="display:block;margin-top:10px;font-size:14px">Priya Mehta · Product Manager</strong></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="head"><span class="eyebrow">Latest Insights</span><h2 class="title sora">Our Latest Articles</h2></div>
+      <div class="b-3">
+        <div class="b-card"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="Blog 1" /><div class="b-body"><h4>Top 10 Web Development Trends in 2026</h4><span>Read More →</span></div></div>
+        <div class="b-card"><img src="../../../public/images/portfolio-fitness.jpg" alt="Blog 2" /><div class="b-body"><h4>Why Mobile Apps Are Essential for Businesses</h4><span>Read More →</span></div></div>
+        <div class="b-card"><img src="../../../public/images/blog-workspace.jpg" alt="Blog 3" /><div class="b-body"><h4>UI/UX Tips to Improve User Engagement</h4><span>Read More →</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cta-warm">
+      <div><h2 class="sora">Ready to Build Your Next Big Product?</h2><p>Let’s turn your ideas into something extraordinary.</p></div>
+      <a class="btn btn-blue" href="#">Contact Us →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="f-grid">
+        <div><div class="brand" style="margin-bottom:12px">Arthtech Supports</div><p style="font-size:14px;color:var(--muted);max-width:260px">Building innovative digital solutions for a better tomorrow.</p></div>
+        <div><h4>Quick Links</h4><ul><li>Home</li><li>About</li><li>Services</li><li>Blog</li><li>Contact</li></ul></div>
+        <div><h4>Our Services</h4><ul><li>Web Development</li><li>Mobile App Development</li><li>UI/UX Design</li><li>Digital Marketing</li></ul></div>
+        <div><h4>Get in Touch</h4><ul><li>info@arthtechsupports.com</li><li>+91 70829 62689</li><li>Phase-8, Sector 73, Mohali, Punjab 160071</li></ul></div>
+      </div>
+      <div class="f-bot"><span>© 2026 Arthtech Supports. All rights reserved.</span><span>Privacy Policy | Terms &amp; Conditions | Disclaimer</span></div>
+    </div>
+  </footer>
+</body>
+</html>

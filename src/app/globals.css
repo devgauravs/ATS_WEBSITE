@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors */
+  --ats-primary: #1769e8;
+  --ats-primary-dark: #1055c4;
+  --ats-primary-soft: #e8f2ff;
+  --ats-secondary: #16b8d4;
+  --ats-cyan: #16b8d4;
+  --ats-navy: #10234b;
+  --ats-light-bg: #f0f7ff;
+  --ats-light-blue: #f0f7ff;
+  --ats-border: #e2ecf8;
+  --ats-muted: #64748b;
+  --ats-muted-light: #94a3b8;
+  --ats-surface: #ffffff;
+
+  /* Spacing & Radius */
+  --ats-container-max: 1200px;
+  --ats-radius-sm: 10px;
+  --ats-radius-md: 16px;
+  --ats-radius-lg: 22px;
+  --ats-radius-pill: 9999px;
+
+  /* Shadows */
+  --ats-shadow-card:
+    0 10px 30px -10px rgba(16, 35, 75, 0.08), 0 2px 8px rgba(23, 105, 232, 0.04);
+  --ats-shadow-card-hover:
+    0 18px 40px -12px rgba(23, 105, 232, 0.16),
+    0 4px 12px rgba(16, 35, 75, 0.06);
+  --ats-shadow-btn: 0 8px 20px -6px rgba(23, 105, 232, 0.45);
+}
+
+@theme inline {
+  --color-primary: var(--ats-primary);
+  --color-primary-dark: var(--ats-primary-dark);
+  --color-primary-soft: var(--ats-primary-soft);
+  --color-secondary: var(--ats-secondary);
+  --color-cyan: var(--ats-cyan);
+  --color-navy: var(--ats-navy);
+  --color-light-blue: var(--ats-light-blue);
+  --color-border-soft: var(--ats-border);
+  --color-muted: var(--ats-muted);
+  --color-muted-light: var(--ats-muted-light);
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  /* Radius */
+  --radius-ats-sm: var(--ats-radius-sm);
+  --radius-ats-md: var(--ats-radius-md);
+  --radius-ats-lg: var(--ats-radius-lg);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--ats-surface);
+  color: var(--ats-navy);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.shadow-ats-card {
+  box-shadow: var(--ats-shadow-card);
+}
+
+.shadow-ats-card-hover {
+  box-shadow: var(--ats-shadow-card-hover);
+}
+
+.shadow-ats-btn {
+  box-shadow: var(--ats-shadow-btn);
+}
+
+.hero-bg {
+  background:
+    radial-gradient(
+      620px 420px at 80% 42%,
+      rgba(22, 184, 212, 0.12) 0%,
+      rgba(23, 105, 232, 0.08) 42%,
+      transparent 72%
+    ),
+    radial-gradient(
+      500px 360px at 14% 18%,
+      rgba(23, 105, 232, 0.07) 0%,
+      transparent 70%
+    ),
+    linear-gradient(180deg, #f8fbff 0%, #eef5ff 65%, #f6faff 100%);
+}
+
+.why-bg {
+  background:
+    radial-gradient(
+      640px 300px at 72% 55%,
+      rgba(23, 105, 232, 0.08) 0%,
+      transparent 72%
+    ),
+    linear-gradient(180deg, #f5f9ff 0%, #edf4fe 100%);
+}
+
+.cta-gradient {
+  background: linear-gradient(98deg, #0e47ad 0%, #1769e8 52%, #16b8d4 100%);
+}
+
+/* Smooth GPU-accelerated animations */
+@keyframes ats-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ats-fade-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ats-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes ats-pulse-glow {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes ats-slide-in {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: ats-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-scale {
+  animation: ats-fade-scale 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float {
+  animation: ats-float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: ats-pulse-glow 7s ease-in-out infinite;
+}
+
+.animate-slide-in {
+  animation: ats-slide-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-scale,
+  .animate-float,
+  .animate-pulse-glow,
+  .animate-slide-in {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

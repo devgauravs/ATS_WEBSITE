@@ -1,0 +1,10 @@
+export { BlogSection } from "./BlogSection";
+export { CtaBannerSection } from "./CtaBannerSection";
+export { HeroSection } from "./HeroSection";
+export { PortfolioSection } from "./PortfolioSection";
+export { ProcessSection } from "./ProcessSection";
+export { ServicesSection } from "./ServicesSection";
+export { TestimonialsSection } from "./TestimonialsSection";
+export { TrustMetricsSection } from "./TrustMetricsSection";
+export { WhoWeAreSection } from "./WhoWeAreSection";
+export { WhyChooseUsSection } from "./WhyChooseUsSection";

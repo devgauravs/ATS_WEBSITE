@@ -1,0 +1,163 @@
+import type { ServiceDetail } from "@/data/service-detail-types";
+
+export const GROWTH_SERVICE_DETAILS: ServiceDetail[] = [
+  {
+    slug: "digital-marketing",
+    name: "Digital Marketing",
+    eyebrow: "Growth & Acquisition",
+    lead: "Data-driven SEO, performance advertising, content strategy, and analytics that turn digital visibility into measurable pipeline.",
+    heroImage: "/images/portfolio-dashboard.jpg",
+    caseImage: "/images/portfolio-ecommerce.jpg",
+    features: [
+      {
+        title: "Technical & On-Page SEO",
+        description: "Keyword strategy, rankings & Core Web Vitals.",
+        icon: "target",
+      },
+      {
+        title: "Performance Ads",
+        description: "Google & Meta campaigns optimized for ROAS.",
+        icon: "trending",
+      },
+      {
+        title: "Content Marketing",
+        description: "High-trust blogs, landing pages & brand copy.",
+        icon: "pen",
+      },
+      {
+        title: "Social Media Growth",
+        description: "Consistent brand voice across LinkedIn & IG.",
+        icon: "layout",
+      },
+      {
+        title: "CRO & Funnels",
+        description: "A/B testing to maximize lead & sales rates.",
+        icon: "zap",
+      },
+      {
+        title: "Analytics Reporting",
+        description: "Clear monthly dashboards tied to real KPIs.",
+        icon: "check",
+      },
+    ],
+    stack: [
+      "GA4",
+      "Search Console",
+      "Google Ads",
+      "Meta Ads",
+      "Technical SEO",
+      "CRO Testing",
+      "Content Ops",
+      "Email Flows",
+    ],
+    outcomeTitle: "Organic Traffic Growth",
+    outcomeValue: "3.2×",
+    outcomeSubtitle: "Average 6-month growth for ongoing SEO partners.",
+  },
+  {
+    slug: "cloud-solutions",
+    name: "Cloud Solutions",
+    eyebrow: "DevOps & Infrastructure",
+    lead: "Reliable cloud architecture, automated CI/CD pipelines, container deployments, and proactive monitoring built to scale effortlessly.",
+    heroImage: "/images/hero-illustration.jpg",
+    caseImage: "/images/portfolio-dashboard.jpg",
+    features: [
+      {
+        title: "Cloud Architecture",
+        description: "Scalable deployments on AWS, GCP & Azure.",
+        icon: "cloud",
+      },
+      {
+        title: "CI/CD Automation",
+        description: "Fast, safe automated build & release pipelines.",
+        icon: "zap",
+      },
+      {
+        title: "Migrations",
+        description: "Zero-downtime moves from legacy hosting.",
+        icon: "layout",
+      },
+      {
+        title: "Security Hardening",
+        description: "IAM policies, backups & TLS best practices.",
+        icon: "check",
+      },
+      {
+        title: "Monitoring & Alerts",
+        description: "24/7 uptime checks, logs & tracing.",
+        icon: "target",
+      },
+      {
+        title: "Cost Optimization",
+        description: "Right-sizing compute & storage spend.",
+        icon: "headphones",
+      },
+    ],
+    stack: [
+      "AWS",
+      "Google Cloud",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Terraform",
+      "Nginx",
+      "Vercel",
+    ],
+    outcomeTitle: "Target Production Uptime",
+    outcomeValue: "99.9%",
+    outcomeSubtitle: "Supported with proactive observability & alerts.",
+  },
+  {
+    slug: "it-consulting",
+    name: "IT Consulting",
+    eyebrow: "Strategic Advisory",
+    lead: "Practical technical strategy, codebase & architecture audits, modernization roadmaps, and senior guidance for growing teams.",
+    heroImage: "/images/team-collab.jpg",
+    caseImage: "/images/team-collab.jpg",
+    features: [
+      {
+        title: "Architecture Reviews",
+        description: "Deep-dive audits for speed, scale & risk.",
+        icon: "target",
+      },
+      {
+        title: "Tech Roadmaps",
+        description: "Clear step-by-step plans aligned to budget.",
+        icon: "layout",
+      },
+      {
+        title: "Legacy Modernization",
+        description: "Safe migrations to modern React/Next.js stacks.",
+        icon: "zap",
+      },
+      {
+        title: "Vendor & Stack Choice",
+        description: "Unbiased evaluation of tools & platforms.",
+        icon: "check",
+      },
+      {
+        title: "Team Enablement",
+        description: "Standards, code reviews & workflow setup.",
+        icon: "palette",
+      },
+      {
+        title: "Fractional Leadership",
+        description: "Ongoing technical advisory as you scale.",
+        icon: "headphones",
+      },
+    ],
+    stack: [
+      "System Design",
+      "Code Audits",
+      "Security Review",
+      "Agile Delivery",
+      "Scaling Plans",
+      "SLA Governance",
+      "QA Strategy",
+      "DevOps",
+    ],
+    outcomeTitle: "Years Advisory Exp.",
+    outcomeValue: "8+ yrs",
+    outcomeSubtitle: "Guiding startups and enterprises worldwide.",
+  },
+];

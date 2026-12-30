@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>06 — Architectural Swiss Grid | Arthtech Supports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9FAFB;
+      --white: #FFFFFF;
+      --line: #E5E7EB;
+      --navy: #0B1F44;
+      --blue: #1E40AF;
+      --amber: #D97706;
+      --muted: #4B5563;
+      --subtle: #6B7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif; background: var(--bg); color: var(--navy);
+      width: 1440px; margin: 0 auto; -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: 'IBM Plex Mono', monospace; }
+    img { display: block; max-width: 100%; }
+    .frame { width: 1240px; margin: 0 auto; border-left: 1px solid var(--line); border-right: 1px solid var(--line); background: var(--white); }
+
+    header { border-bottom: 1px solid var(--line); height: 74px; display: flex; align-items: center; justify-content: space-between; padding: 0 36px; background: var(--white); }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 15.5px; letter-spacing: -0.02em; }
+    .nav-links { list-style: none; display: flex; gap: 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+    .nav-links .active { color: var(--blue); }
+    .btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 22px; font-size: 13.5px; font-weight: 600; border-radius: 6px; text-decoration: none; }
+    .btn-navy { background: var(--navy); color: #FFF; }
+    .btn-blue { background: var(--blue); color: #FFF; }
+    .btn-line { border: 1px solid #CBD5E1; color: var(--navy); background: #FFF; }
+
+    /* Hero + Vertical KPI rail */
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.72fr 0.23fr; border-bottom: 1px solid var(--line); }
+    .hero-left { padding: 64px 44px; border-right: 1px solid var(--line); }
+    .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 600; color: var(--blue); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 18px; }
+    .kicker i { width: 7px; height: 7px; background: var(--amber); display: inline-block; }
+    .hero-left h1 { font-size: 48px; line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; color: var(--navy); }
+    .hero-left p { font-size: 16px; line-height: 1.65; color: var(--muted); margin-top: 18px; max-width: 480px; }
+    .hero-actions { display: flex; gap: 12px; margin-top: 28px; }
+    .hero-mid { border-right: 1px solid var(--line); overflow: hidden; background: var(--bg); display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .hero-mid img { width: 100%; height: 100%; object-fit: cover; border: 1px solid var(--line); }
+    .kpi-rail { display: flex; flex-direction: column; }
+    .kr-cell { flex: 1; padding: 20px 22px; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid var(--line); }
+    .kr-cell:last-child { border-bottom: none; }
+    .kr-cell strong { font-size: 28px; font-weight: 800; color: var(--navy); line-height: 1; }
+    .kr-cell span { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--subtle); margin-top: 5px; }
+
+    /* Section Header Bar */
+    .bar-head { padding: 34px 44px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: flex-end; background: var(--bg); }
+    .bar-head h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+    .bar-head .idx { font-size: 12px; color: var(--blue); font-weight: 600; margin-bottom: 6px; display: block; }
+
+    /* 3x2 Capability Matrix */
+    .matrix { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+    .m-cell { padding: 36px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .m-cell:nth-child(3n) { border-right: none; }
+    .m-cell:nth-child(n+4) { border-bottom: none; }
+    .m-num { font-size: 12px; color: var(--subtle); margin-bottom: 18px; display: block; }
+    .m-ico { width: 40px; height: 40px; border: 1px solid #BFDBFE; background: #EFF6FF; color: var(--blue); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; border-radius: 6px; font-weight: 700; }
+    .m-cell h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
+    .m-cell p { font-size: 14px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
+    .m-link { font-size: 13px; font-weight: 600; color: var(--blue); }
+
+    /* About Split */
+    .about-split { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--line); }
+    .about-txt { padding: 52px 44px; border-right: 1px solid var(--line); }
+    .about-txt h2 { font-size: 34px; font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
+    .about-txt p { font-size: 15.5px; color: var(--muted); line-height: 1.65; margin-bottom: 24px; }
+    .about-img { padding: 26px; background: var(--bg); }
+    .about-img img { width: 100%; height: 290px; object-fit: cover; border: 1px solid var(--line); }
+
+    /* Selected Impact */
+    .impact-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+    .i-card { border-right: 1px solid var(--line); padding: 28px; }
+    .i-card:last-child { border-right: none; }
+    .i-card img { width: 100%; height: 195px; object-fit: cover; border: 1px solid var(--line); margin-bottom: 18px; }
+    .i-tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--amber); border: 1px solid #FDE68A; background: #FFFBEB; padding: 3px 9px; border-radius: 4px; margin-bottom: 10px; }
+    .i-card h3 { font-size: 19px; font-weight: 700; margin-bottom: 4px; }
+    .i-card span { font-size: 13px; color: var(--subtle); }
+
+    /* Linear Methodology */
+    .meth-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+    .me-cell { padding: 34px 30px; border-right: 1px solid var(--line); }
+    .me-cell:last-child { border-right: none; }
+    .me-num { font-size: 46px; font-weight: 800; color: #DBEAFE; line-height: 1; margin-bottom: 10px; border-top: 3px solid var(--blue); padding-top: 14px; }
+    .me-cell h4 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .me-cell p { font-size: 13.5px; color: var(--muted); }
+
+    /* Testimonials */
+    .quote-row { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--line); }
+    .qr-cell { padding: 40px 44px; border-right: 1px solid var(--line); }
+    .qr-cell:last-child { border-right: none; }
+    .qr-cell blockquote { font-size: 17px; line-height: 1.6; font-weight: 500; color: var(--navy); margin-bottom: 20px; }
+    .qr-author { display: flex; align-items: center; gap: 12px; }
+    .qr-author img { width: 44px; height: 44px; border-radius: 4px; object-fit: cover; object-position: top; }
+    .qr-author strong { display: block; font-size: 13.5px; }
+    .qr-author span { font-size: 12px; color: var(--subtle); }
+
+    /* Journal */
+    .jour-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+    .j-cell { padding: 28px; border-right: 1px solid var(--line); }
+    .j-cell:last-child { border-right: none; }
+    .j-cell img { width: 100%; height: 165px; object-fit: cover; border: 1px solid var(--line); margin-bottom: 14px; }
+    .j-cell small { font-size: 11.5px; color: var(--subtle); display: block; margin-bottom: 6px; }
+    .j-cell h4 { font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
+    .j-cell b { font-size: 12.5px; color: var(--blue); }
+
+    /* Consultation CTA */
+    .cta-exec { padding: 48px 44px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); border-left: 5px solid var(--blue); background: #F8FAFC; }
+    .cta-exec h2 { font-size: 30px; font-weight: 800; }
+    .cta-exec p { color: var(--muted); font-size: 15px; margin-top: 4px; }
+
+    /* Footer */
+    .f-grid { display: grid; grid-template-columns: 1.4fr 0.85fr 1fr 1.15fr; padding: 44px; gap: 36px; border-bottom: 1px solid var(--line); background: var(--bg); }
+    .f-grid h4 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--navy); margin-bottom: 14px; }
+    .f-grid ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 13.5px; color: var(--muted); }
+    .f-bot { padding: 18px 44px; display: flex; justify-content: space-between; font-size: 12.5px; color: var(--subtle); background: var(--white); }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <div class="brand">
+        <svg width="28" height="26" viewBox="0 0 44 40" fill="none">
+          <path d="M16.2 3.2C17.4 0.8 20.6 0.8 21.8 3.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L19 25.6L13.5 37.4C12.9 38.7 11.6 39.5 10.2 39.5H3.4C1 39.5 -0.6 37 0.5 34.8L16.2 3.2Z" fill="#0B1F44"/>
+          <path d="M22.2 4.2L37.5 34.8C38.6 37 37 39.5 34.6 39.5H27.8C26.4 39.5 25.1 38.7 24.5 37.4L16.8 20.9L22.2 4.2Z" fill="#1E40AF"/>
+          <path d="M12.2 26.5H25.8L22.4 19.6H15.6L12.2 26.5Z" fill="#FFF"/>
+        </svg>
+        ARTHTECH SUPPORTS
+      </div>
+      <ul class="nav-links"><li class="active">Home</li><li>About</li><li>Services</li><li>Portfolio</li><li>Careers</li><li>Blog</li><li>Contact</li></ul>
+      <a class="btn btn-navy" href="#">Get a Quote</a>
+    </header>
+
+    <section class="hero-grid">
+      <div class="hero-left">
+        <span class="kicker mono"><i></i> Enterprise Digital Consulting</span>
+        <h1>Engineering Digital Advantage for Growing Enterprises</h1>
+        <p>Arthtech Supports delivers precision Web Development, Mobile Apps, UI/UX Systems, Cloud Architecture, and Digital Marketing with measurable business outcomes.</p>
+        <div class="hero-actions">
+          <a class="btn btn-blue" href="#">Start a Project →</a>
+          <a class="btn btn-line" href="#">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-mid"><img src="../../../public/images/hero-illustration.jpg" alt="Enterprise visual" /></div>
+      <div class="kpi-rail">
+        <div class="kr-cell"><strong>8+</strong><span>Years Exp.</span></div>
+        <div class="kr-cell"><strong>10K+</strong><span>Projects</span></div>
+        <div class="kr-cell"><strong>Global</strong><span>Clients</span></div>
+        <div class="kr-cell"><strong>24/7</strong><span>Support</span></div>
+      </div>
+    </section>
+
+    <div class="bar-head">
+      <div><span class="idx mono">01 / CAPABILITIES</span><h2>Our Services</h2></div>
+      <span style="font-size:14px;color:var(--muted)">Structured expertise across the full digital lifecycle</span>
+    </div>
+    <div class="matrix">
+      <div class="m-cell"><span class="m-num mono">01.1</span><div class="m-ico">&lt;/&gt;</div><h3>Web Development</h3><p>Scalable web applications, portals, and APIs built on modern enterprise stacks.</p><span class="m-link">Explore →</span></div>
+      <div class="m-cell"><span class="m-num mono">01.2</span><div class="m-ico">□</div><h3>Mobile App Development</h3><p>Reliable Android and iOS applications engineered for performance and security.</p><span class="m-link">Explore →</span></div>
+      <div class="m-cell"><span class="m-num mono">01.3</span><div class="m-ico">◈</div><h3>UI/UX Design</h3><p>Structured design systems and clear workflows that elevate user adoption.</p><span class="m-link">Explore →</span></div>
+      <div class="m-cell"><span class="m-num mono">01.4</span><div class="m-ico">↗</div><h3>Digital Marketing</h3><p>Data-backed SEO, analytics, and campaign strategy driving measurable ROI.</p><span class="m-link">Explore →</span></div>
+      <div class="m-cell"><span class="m-num mono">01.5</span><div class="m-ico">☁</div><h3>Cloud Solutions</h3><p>Resilient infrastructure, migrations, DevOps automation, and monitoring.</p><span class="m-link">Explore →</span></div>
+      <div class="m-cell"><span class="m-num mono">01.6</span><div class="m-ico">⊞</div><h3>IT Consulting</h3><p>Technical architecture reviews, modernization roadmaps, and team enablement.</p><span class="m-link">Explore →</span></div>
+    </div>
+
+    <div class="about-split">
+      <div class="about-txt">
+        <span class="kicker mono">02 / WHO WE ARE</span>
+        <h2>Built on Rigor, Transparency &amp; Long-Term Trust</h2>
+        <p>From fast-growing startups to established enterprises, organizations rely on Arthtech Supports for senior engineering execution and predictable on-time delivery.</p>
+        <a class="btn btn-navy" href="#">Company Overview →</a>
+      </div>
+      <div class="about-img"><img src="../../../public/images/team-collab.jpg" alt="Executive team" /></div>
+    </div>
+
+    <div class="bar-head">
+      <div><span class="idx mono">03 / SELECTED IMPACT</span><h2>Proven Case Studies</h2></div>
+      <span style="font-size:14px;color:var(--blue);font-weight:600">View Portfolio →</span>
+    </div>
+    <div class="impact-grid">
+      <div class="i-card"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="E-Commerce" /><span class="i-tag mono">+38% CONVERSION</span><h3>E-Commerce Platform</h3><span>Web Development</span></div>
+      <div class="i-card"><img src="../../../public/images/portfolio-fitness.jpg" alt="Fitness App" /><span class="i-tag mono">4.9★ STORE RATING</span><h3>Fitness Mobile App</h3><span>Mobile App Development</span></div>
+      <div class="i-card"><img src="../../../public/images/portfolio-dashboard.jpg" alt="Dashboard" /><span class="i-tag mono">2X FASTER LOAD</span><h3>Analytics Dashboard</h3><span>UI/UX Design</span></div>
+    </div>
+
+    <div class="bar-head"><div><span class="idx mono">04 / METHODOLOGY</span><h2>Our Working Process</h2></div></div>
+    <div class="meth-grid">
+      <div class="me-cell"><div class="me-num mono">01</div><h4>Discover</h4><p>Stakeholder alignment, requirements &amp; architecture.</p></div>
+      <div class="me-cell"><div class="me-num mono">02</div><h4>Design</h4><p>System design, wireframes &amp; clickable specs.</p></div>
+      <div class="me-cell"><div class="me-num mono">03</div><h4>Develop</h4><p>Agile sprints, code reviews &amp; rigorous QA.</p></div>
+      <div class="me-cell"><div class="me-num mono">04</div><h4>Deliver</h4><p>Production launch, SLA &amp; ongoing advisory.</p></div>
+    </div>
+
+    <div class="quote-row">
+      <div class="qr-cell"><blockquote>“Arthtech Supports delivered our project on time with exceptional quality and executive-level clarity throughout every sprint.”</blockquote><div class="qr-author"><img src="../../../public/images/avatar-rahul.jpg" alt="Rahul" /><div><strong>Rahul Sharma</strong><span>CEO · Enterprise Partner</span></div></div></div>
+      <div class="qr-cell"><blockquote>“Professional team, great communication, and outstanding results. A dependable engineering partner we continue to trust.”</blockquote><div class="qr-author"><img src="../../../public/images/avatar-priya.jpg" alt="Priya" /><div><strong>Priya Mehta</strong><span>Product Manager</span></div></div></div>
+    </div>
+
+    <div class="bar-head"><div><span class="idx mono">05 / PERSPECTIVES</span><h2>Latest Articles</h2></div></div>
+    <div class="jour-grid">
+      <div class="j-cell"><img src="../../../public/images/portfolio-ecommerce.jpg" alt="Article 1" /><small class="mono">DEC 20, 2026</small><h4>Top 10 Web Development Trends in 2026</h4><b>Read Article →</b></div>
+      <div class="j-cell"><img src="../../../public/images/portfolio-fitness.jpg" alt="Article 2" /><small class="mono">DEC 12, 2026</small><h4>Why Mobile Apps Are Essential for Businesses</h4><b>Read Article →</b></div>
+      <div class="j-cell"><img src="../../../public/images/blog-workspace.jpg" alt="Article 3" /><small class="mono">DEC 05, 2026</small><h4>UI/UX Tips to Improve User Engagement</h4><b>Read Article →</b></div>
+    </div>
+
+    <div class="cta-exec">
+      <div><h2>Ready to Discuss Your Initiative?</h2><p>Schedule a technical consultation with our leadership team.</p></div>
+      <a class="btn btn-blue" href="#">Schedule a Consultation →</a>
+    </div>
+
+    <div class="f-grid">
+      <div><div class="brand" style="margin-bottom:12px">ARTHTECH SUPPORTS</div><p style="font-size:13.5px;color:var(--muted);max-width:260px">Building innovative digital solutions for a better tomorrow.</p></div>
+      <div><h4>Quick Links</h4><ul><li>Home</li><li>About</li><li>Services</li><li>Blog</li><li>Contact</li></ul></div>
+      <div><h4>Services</h4><ul><li>Web Development</li><li>Mobile App Development</li><li>UI/UX Design</li><li>Digital Marketing</li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li>info@arthtechsupports.com</li><li>+91 70829 62689</li><li>Phase-8, Sector 73, Mohali, Punjab 160071</li></ul></div>
+    </div>
+    <div class="f-bot"><span>© 2026 Arthtech Supports. All rights reserved.</span><span>Privacy Policy · Terms &amp; Conditions · Disclaimer</span></div>
+  </div>
+</body>
+</html>
