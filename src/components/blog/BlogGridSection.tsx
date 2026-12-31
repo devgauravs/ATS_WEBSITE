@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Badge, Card, Container, Section } from "@/components/ui";
+import { Badge, Card, Container, Reveal, Section } from "@/components/ui";
 import { BLOG_ARTICLES, BLOG_CATEGORIES } from "@/data/blog-data";
 import { cn } from "@/lib/utils";
 
@@ -85,38 +85,40 @@ export function BlogGridSection() {
         )}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filtered.map((post) => (
-            <article
-              key={post.id}
-              className="bg-white border border-border-soft rounded-[20px] overflow-hidden shadow-ats-card flex flex-col transition-all duration-200 hover:-translate-y-1 hover:shadow-ats-card-hover"
-            >
-              <div className="relative aspect-[16/10] overflow-hidden bg-light-blue">
-                <Image
-                  src={post.image}
-                  alt={post.title}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 370px"
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-5 flex flex-col flex-1">
-                <Badge variant="cyan" className="self-start text-[11px] mb-2.5">
-                  {post.category}
-                </Badge>
-                <h3 className="text-[17px] leading-[1.38] font-bold text-navy mb-3 flex-1">
-                  {post.title}
-                </h3>
-                <div className="flex items-center justify-between text-[12px] text-muted border-t border-border-soft pt-2.5">
-                  <span>{post.date}</span>
-                  <Link
-                    href="/contact"
-                    className="font-bold text-primary hover:underline"
-                  >
-                    Read More →
-                  </Link>
+          {filtered.map((post, index) => (
+            <Reveal key={post.id} delay={index * 70} className="h-full">
+              <article className="group h-full bg-white border border-border-soft rounded-[20px] overflow-hidden shadow-ats-card flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-ats-card-hover">
+                <div className="relative aspect-[16/10] overflow-hidden bg-light-blue">
+                  <Image
+                    src={post.image}
+                    alt={post.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 370px"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-              </div>
-            </article>
+                <div className="p-5 flex flex-col flex-1">
+                  <Badge
+                    variant="cyan"
+                    className="self-start text-[11px] mb-2.5"
+                  >
+                    {post.category}
+                  </Badge>
+                  <h3 className="text-[17px] leading-[1.38] font-bold text-navy mb-3 flex-1">
+                    {post.title}
+                  </h3>
+                  <div className="flex items-center justify-between text-[12px] text-muted border-t border-border-soft pt-2.5">
+                    <span>{post.date}</span>
+                    <Link
+                      href="/contact"
+                      className="font-bold text-primary hover:underline"
+                    >
+                      Read More →
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            </Reveal>
           ))}
         </div>
       </Container>
