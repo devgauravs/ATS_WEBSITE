@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ShieldCheck } from "lucide-react";
 import { QuoteForm } from "@/components/forms/QuoteForm";
-import { CenteredPageHero } from "@/components/shared";
+import { CenteredPageHero, CountUpValue } from "@/components/shared";
 import { Card, Container, Reveal, Section } from "@/components/ui";
 
 export const metadata: Metadata = {
@@ -70,7 +70,9 @@ export default function QuotePage() {
             <Reveal delay={240}>
               <Card interactive padding="md">
                 <strong className="block text-[30px] font-extrabold leading-tight">
-                  <span className="ats-hero-gradient-flow">120+</span>
+                  <span className="ats-hero-gradient-flow">
+                    <CountUpValue value="120+" durationMs={1500} />
+                  </span>
                 </strong>
                 <span className="text-[13.5px] text-muted">
                   Projects delivered worldwide · 10+ years

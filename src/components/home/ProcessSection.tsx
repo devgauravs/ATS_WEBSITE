@@ -21,9 +21,15 @@ export function ProcessSection() {
         </Reveal>
 
         <div className="relative grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+          {/* Base track line */}
           <div
             aria-hidden="true"
-            className="hidden sm:block absolute top-[30px] left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-[#D8B4FE] via-[#93C5FD] to-[#67E8F9]"
+            className="hidden sm:block absolute top-[29px] left-[12%] right-[12%] h-[3px] rounded-full bg-border-soft"
+          />
+          {/* Animated gradient fill beam from Discover → Deliver */}
+          <div
+            aria-hidden="true"
+            className="ats-process-fill hidden sm:block absolute top-[29px] left-[12%] right-[12%] h-[3px] rounded-full bg-gradient-to-r from-[#7C2AE8] via-[#165BF1] to-[#00C2F3] shadow-[0_0_12px_rgba(22,91,241,0.45)]"
           />
           {PROCESS_STEPS.map((step, index) => {
             const Icon = stepIcons[step.icon];
@@ -35,8 +41,14 @@ export function ProcessSection() {
                 className="relative z-10"
               >
                 <div className="group">
-                  <div className="w-[60px] h-[60px] rounded-full bg-brand-gradient text-white border-4 border-white flex items-center justify-center mx-auto mb-3.5 shadow-[0_10px_22px_-6px_rgba(124,42,232,0.45)] transition-transform duration-200 group-hover:scale-110">
-                    <Icon className="w-6 h-6" />
+                  <div className="relative w-[60px] h-[60px] rounded-full bg-white border-2 border-border-soft ring-4 ring-white flex items-center justify-center mx-auto mb-3.5 shadow-[0_10px_22px_-10px_rgba(124,42,232,0.28)] overflow-hidden transition-transform duration-200 group-hover:scale-110">
+                    <span
+                      aria-hidden="true"
+                      className={`ats-step-fill-${index} absolute inset-0 rounded-full bg-brand-gradient shadow-[0_10px_22px_-6px_rgba(124,42,232,0.5)]`}
+                    />
+                    <Icon
+                      className={`ats-step-icon-${index} relative z-10 w-6 h-6 text-primary`}
+                    />
                   </div>
                   <h4 className="text-[16px] font-bold text-navy">
                     {step.title}

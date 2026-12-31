@@ -1,4 +1,5 @@
 import { Globe, Rocket, ShieldCheck, Users } from "lucide-react";
+import { CountUpValue } from "@/components/shared";
 import { Container, Reveal } from "@/components/ui";
 import { TRUST_METRICS, type TrustMetric } from "@/data/home-data";
 import { cn } from "@/lib/utils";
@@ -43,7 +44,10 @@ export function TrustMetricsSection() {
                           : "text-[16.5px] leading-[1.3] font-bold"
                       )}
                     >
-                      {metric.value}
+                      <CountUpValue
+                        value={metric.value}
+                        durationMs={metric.value.startsWith("10") ? 1100 : 1500}
+                      />
                     </strong>
                     {metric.label && (
                       <span className="block text-[13.5px] font-medium text-muted mt-0.5">

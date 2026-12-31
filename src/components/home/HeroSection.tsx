@@ -48,9 +48,6 @@ export function HeroSection() {
             style={{ animationDelay: "200ms" }}
             className="animate-fade-up mt-7 flex flex-wrap items-center gap-3.5"
           >
-            <Button href="/quote" showArrow>
-              Start a Project
-            </Button>
             <Button href="/services" variant="secondary">
               Explore Services
             </Button>

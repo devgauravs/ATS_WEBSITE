@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="min-h-full flex flex-col font-sans text-navy bg-white">
+      <body className="min-h-full flex flex-col font-sans text-navy bg-[var(--ats-surface)]">
         <AppProviders>{children}</AppProviders>
       </body>
     </html>

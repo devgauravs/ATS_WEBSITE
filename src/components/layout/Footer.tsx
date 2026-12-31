@@ -12,7 +12,7 @@ import {
 
 export function Footer() {
   return (
-    <footer className="bg-gradient-to-b from-[#FAF8FF] to-[#EEF5FF] border-t border-border-soft pt-14">
+    <footer className="bg-gradient-to-b from-[#F4F7FC] to-[#E8EFF9] border-t border-border-soft pt-14">
       <Container>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.85fr_1fr_1.15fr] gap-10 lg:gap-12 pb-11">
           <div>

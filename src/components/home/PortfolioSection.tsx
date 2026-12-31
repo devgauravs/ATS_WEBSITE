@@ -22,7 +22,7 @@ export function PortfolioSection() {
             <Reveal key={project.id} delay={index * 100}>
               <Link
                 href="/portfolio"
-                className="group block bg-white border border-border-soft rounded-[20px] overflow-hidden shadow-ats-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-ats-card-hover"
+                className={`ats-work-card ats-work-card-${index} group block bg-white border border-border-soft rounded-[20px] overflow-hidden shadow-ats-card transition-all duration-300 hover:-translate-y-2 hover:shadow-ats-card-hover`}
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-light-blue">
                   <Image
@@ -31,6 +31,10 @@ export function PortfolioSection() {
                     fill
                     sizes="(max-width: 768px) 100vw, 370px"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className={`ats-work-sheen ats-work-sheen-${index}`}
                   />
                 </div>
                 <div className="p-5 flex items-center justify-between gap-3.5">
@@ -44,7 +48,7 @@ export function PortfolioSection() {
                   </div>
                   <span
                     aria-hidden="true"
-                    className="w-9 h-9 rounded-full bg-brand-gradient text-white flex items-center justify-center shrink-0 shadow-[0_6px_16px_-4px_rgba(124,42,232,0.45)] transition-all group-hover:brightness-95 group-hover:translate-x-1"
+                    className={`ats-work-arrow ats-work-arrow-${index} w-9 h-9 rounded-full bg-brand-gradient text-white flex items-center justify-center shrink-0 shadow-[0_6px_16px_-4px_rgba(124,42,232,0.45)] transition-all group-hover:brightness-95 group-hover:translate-x-1`}
                   >
                     <ArrowRight className="w-4 h-4" />
                   </span>

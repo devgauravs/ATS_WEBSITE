@@ -4,12 +4,14 @@ import {
   ServicesGridSection,
   ServicesHeroSection,
   ServicesProcessSection,
+  ServicesProofSection,
+  ServicesTechStackSection,
 } from "@/components/services";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Our Services",
   description:
-    "Explore Arthtech Supports services: Web Development, Mobile App Development, UI/UX Design, Digital Marketing, Cloud Solutions, and IT Consulting.",
+    "Explore Arthtech Supports services: Mobile App Development, Web Development, Backend & API Development, UI/UX Design, Digital Marketing & SEO, Cloud Solutions & DevOps, and QA & Software Testing.",
 };
 
 export default function ServicesPage() {
@@ -17,6 +19,8 @@ export default function ServicesPage() {
     <>
       <ServicesHeroSection />
       <ServicesGridSection />
+      <ServicesTechStackSection />
+      <ServicesProofSection />
       <ServicesProcessSection />
       <CtaBannerSection
         title="Not Sure Which Service Fits?"

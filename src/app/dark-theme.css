@@ -1,39 +1,39 @@
-/* Dark mode overrides — strictly scoped under html.dark so light mode is 100% untouched */
+/* Video-matched Dark Mode (sleek matte slate-navy, crisp borders & blue/teal accents) */
 
 html.dark {
   color-scheme: dark;
-  --ats-violet: #a86bff;
-  --ats-violet-deep: #8d48ec;
-  --ats-primary: #7aa2ff;
-  --ats-primary-dark: #5c88ff;
-  --ats-primary-soft: rgba(141, 72, 236, 0.22);
-  --ats-secondary: #6cbdf0;
-  --ats-cyan: #6cbdf0;
-  --ats-navy: #f5f2ff;
-  --ats-navy-light: #e5dfff;
-  --ats-light-bg: #150341;
-  --ats-light-blue: #1f0858;
-  --ats-border: rgba(164, 138, 255, 0.24);
-  --ats-muted: #c2b8e6;
-  --ats-muted-light: #9387c2;
-  --ats-surface: #0c0129;
+  --ats-violet: #818cf8;
+  --ats-violet-deep: #6366f1;
+  --ats-primary: #3b82f6;
+  --ats-primary-dark: #2563eb;
+  --ats-primary-soft: rgba(59, 130, 246, 0.18);
+  --ats-secondary: #2dd4bf;
+  --ats-cyan: #22d3ee;
+  --ats-navy: #f8fafc;
+  --ats-navy-light: #e2e8f0;
+  --ats-light-bg: #111827;
+  --ats-light-blue: #1e293b;
+  --ats-border: rgba(148, 163, 184, 0.16);
+  --ats-muted: #94a3b8;
+  --ats-muted-light: #64748b;
+  --ats-surface: #0b111e;
   --ats-shadow-card:
-    0 14px 36px -12px rgba(4, 0, 20, 0.65), 0 2px 14px rgba(107, 78, 255, 0.14);
+    0 14px 36px -14px rgba(2, 6, 23, 0.65), 0 2px 10px rgba(15, 23, 42, 0.35);
   --ats-shadow-card-hover:
-    0 20px 44px -12px rgba(56, 24, 161, 0.55),
-    0 4px 18px rgba(141, 72, 236, 0.28);
-  --ats-shadow-btn: 0 12px 26px -6px rgba(141, 72, 236, 0.5);
+    0 20px 44px -14px rgba(2, 6, 23, 0.78), 0 4px 18px rgba(59, 130, 246, 0.18);
+  --ats-shadow-btn: 0 10px 24px -6px rgba(59, 130, 246, 0.42);
 }
 
 html.dark body {
-  background: #0c0129;
-  color: #f5f2ff;
+  background: #0b111e;
+  color: #f8fafc;
 }
 
 /* Header & Navigation */
 html.dark header {
-  background: rgba(12, 1, 41, 0.86);
-  border-bottom-color: rgba(164, 138, 255, 0.18);
+  background: rgba(15, 23, 42, 0.88);
+  border-bottom-color: rgba(148, 163, 184, 0.14);
+  box-shadow: 0 8px 28px -18px rgba(2, 6, 23, 0.75);
 }
 
 html.dark .ats-header-logo {
@@ -43,191 +43,175 @@ html.dark .ats-header-logo {
 }
 
 html.dark .ats-header-logo img {
-  filter: brightness(1.14) saturate(1.12)
-    drop-shadow(0 0 12px rgba(141, 72, 236, 0.3));
+  mix-blend-mode: lighten;
+  filter: none;
 }
 
 html.dark header nav a {
-  color: #ddd6ff;
+  color: #cbd5e1;
 }
 
 html.dark header nav a:hover {
-  color: #ffffff;
-  background-color: rgba(141, 72, 236, 0.2);
+  color: #f8fafc;
+  background-color: rgba(59, 130, 246, 0.14);
 }
 
-/* Theme toggle button */
-html.dark .ats-theme-toggle {
-  background: rgba(31, 8, 88, 0.85);
-  border-color: rgba(164, 138, 255, 0.34);
-  color: #fde68a;
-}
-
-html.dark .ats-theme-toggle:hover {
-  background: rgba(56, 24, 161, 0.85);
-  border-color: rgba(196, 176, 255, 0.55);
+html.dark header nav a.font-semibold {
+  color: #f8fafc;
+  background-color: rgba(59, 130, 246, 0.16);
 }
 
 /* Social Icon trigger stays crisp & high-contrast in dark mode */
 html.dark .ats-social-trigger {
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(196, 176, 255, 0.3);
-  color: #ffffff;
+  background: #1e293b;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #f8fafc;
 }
 
 html.dark .ats-social-trigger:hover {
-  background: rgba(141, 72, 236, 0.45);
+  background: rgba(59, 130, 246, 0.25);
+  border-color: rgba(96, 165, 250, 0.4);
 }
 
-/* Hero & Section Backgrounds (matched to reference dark mode photo) */
+/* Hero & Section Backgrounds (matte slate-navy with subtle ambient glow) */
 html.dark .hero-bg {
   background:
-    linear-gradient(rgba(164, 138, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(164, 138, 255, 0.045) 1px, transparent 1px),
     radial-gradient(
-      68% 48% at 50% 96%,
-      rgba(74, 35, 202, 0.72) 0%,
-      rgba(56, 24, 161, 0.42) 38%,
+      620px 420px at 80% 34%,
+      rgba(59, 130, 246, 0.14) 0%,
+      rgba(99, 102, 241, 0.08) 44%,
       transparent 74%
     ),
     radial-gradient(
-      52% 46% at 82% 28%,
-      rgba(141, 72, 236, 0.22) 0%,
+      520px 360px at 14% 16%,
+      rgba(45, 212, 191, 0.08) 0%,
       transparent 70%
     ),
-    linear-gradient(180deg, #0c0129 0%, #150341 52%, #1d085c 86%, #13043a 100%);
-  background-size:
-    44px 44px,
-    44px 44px,
-    auto,
-    auto,
-    auto;
-  border-bottom: 1px solid rgba(164, 138, 255, 0.18);
+    linear-gradient(180deg, #0b111e 0%, #0f172a 58%, #0b111e 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
 }
 
 html.dark .why-bg {
   background:
     radial-gradient(
       560px 320px at 18% 25%,
-      rgba(141, 72, 236, 0.22) 0%,
+      rgba(99, 102, 241, 0.1) 0%,
       transparent 70%
     ),
     radial-gradient(
       640px 300px at 78% 65%,
-      rgba(70, 112, 224, 0.24) 0%,
+      rgba(45, 212, 191, 0.08) 0%,
       transparent 72%
     ),
-    linear-gradient(180deg, #110336 0%, #1a074c 52%, #110336 100%);
+    linear-gradient(180deg, #0e1626 0%, #111b2e 52%, #0e1626 100%);
 }
 
 html.dark .bg-icon-soft {
   background: linear-gradient(
     135deg,
-    rgba(141, 72, 236, 0.3) 0%,
-    rgba(70, 112, 224, 0.24) 55%,
-    rgba(108, 189, 240, 0.2) 100%
+    rgba(59, 130, 246, 0.22) 0%,
+    rgba(99, 102, 241, 0.2) 55%,
+    rgba(45, 212, 191, 0.16) 100%
   );
-  color: #c4b5fd;
+  color: #60a5fa;
 }
 
-/* White & light section surfaces */
+/* Section surfaces */
 html.dark section.bg-white,
 html.dark [class*="from-white"][class*="to-[#F9F8FF]"],
 html.dark [class*="from-white"][class*="to-[#F6F4FF]"],
 html.dark [class*="from-[#FAF8FF]"][class*="to-white"] {
-  background: linear-gradient(180deg, #0f0230 0%, #15043e 100%);
+  background: linear-gradient(180deg, #0b111e 0%, #0f172a 100%);
 }
 
+/* Cards & frosted light containers -> matte dark slate cards */
 html.dark .bg-white:not(.ats-btn-white):not(.ats-theme-toggle),
 html.dark .bg-white\/98,
 html.dark .bg-white\/95,
 html.dark .bg-white\/92,
-html.dark .bg-white\/88 {
-  background-color: rgba(25, 7, 74, 0.88);
+html.dark .bg-white\/88,
+html.dark .bg-white\/85 {
+  background-color: #141c2d;
 }
 
 html.dark .border-white,
 html.dark .border-white\/95 {
-  border-color: rgba(164, 138, 255, 0.24);
+  border-color: rgba(148, 163, 184, 0.16);
 }
 
 html.dark [class*="bg-gradient-to-b"][class*="from-[#FAF8FF]"],
 html.dark [class*="bg-gradient-to-br"][class*="from-[#F3EBFF]"],
 html.dark [class*="bg-gradient-to-br"][class*="from-[#EBF4FF]"] {
-  background: linear-gradient(
-    145deg,
-    rgba(31, 8, 88, 0.92) 0%,
-    rgba(21, 5, 65, 0.92) 100%
-  );
+  background: linear-gradient(145deg, #162033 0%, #121a2b 100%);
 }
 
-/* Cards & inputs */
 html.dark .shadow-ats-card {
-  border-color: rgba(164, 138, 255, 0.24);
+  border-color: rgba(148, 163, 184, 0.16);
 }
 
 html.dark .shadow-ats-card-hover:hover,
 html.dark .hover\:shadow-ats-card-hover:hover {
-  border-color: rgba(168, 107, 255, 0.55);
+  border-color: rgba(96, 165, 250, 0.42);
 }
 
+/* Inputs & forms */
 html.dark input,
 html.dark textarea,
 html.dark select {
-  background-color: #120436 !important;
-  color: #f5f2ff !important;
-  border-color: rgba(164, 138, 255, 0.28) !important;
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: rgba(148, 163, 184, 0.22) !important;
 }
 
 html.dark input::placeholder,
 html.dark textarea::placeholder {
-  color: #9387c2 !important;
+  color: #64748b !important;
 }
 
 /* Text legibility */
 html.dark .text-slate-700,
 html.dark .text-slate-600 {
-  color: #cfc6ee;
+  color: #cbd5e1;
 }
 
 html.dark .bg-slate-100 {
-  background-color: rgba(164, 138, 255, 0.14);
-  border-color: rgba(164, 138, 255, 0.24);
-  color: #ddd6ff;
+  background-color: rgba(148, 163, 184, 0.12);
+  border-color: rgba(148, 163, 184, 0.2);
+  color: #e2e8f0;
 }
 
 html.dark .bg-\[\#ECFEFF\] {
-  background-color: rgba(108, 189, 240, 0.16);
-  border-color: rgba(108, 189, 240, 0.34);
-  color: #9ad8fb;
+  background-color: rgba(45, 212, 191, 0.14);
+  border-color: rgba(45, 212, 191, 0.3);
+  color: #5eead4;
 }
 
-/* White CTA button stays crisp white with dark text like reference photo */
+/* Buttons */
 html.dark .ats-btn-white {
-  background-color: #ffffff;
-  color: #131827;
-  box-shadow: 0 10px 24px -6px rgba(141, 72, 236, 0.35);
+  background-color: #f8fafc;
+  color: #0f172a;
+  box-shadow: 0 10px 24px -6px rgba(2, 6, 23, 0.5);
 }
 
 html.dark .ats-btn-white:hover {
-  background-color: #f3efff;
+  background-color: #e2e8f0;
 }
 
 html.dark .ats-btn-secondary {
-  background-color: rgba(31, 8, 88, 0.72);
-  color: #e9dfff;
-  border-color: rgba(168, 107, 255, 0.55);
+  background-color: #162033;
+  color: #e2e8f0;
+  border-color: rgba(148, 163, 184, 0.28);
 }
 
 html.dark .ats-btn-secondary:hover {
-  background-color: rgba(56, 24, 161, 0.8);
-  border-color: #c4b5fd;
+  background-color: #1e293b;
+  border-color: rgba(96, 165, 250, 0.5);
 }
 
 /* Footer */
 html.dark footer {
-  background: #08011c;
-  border-top: 1px solid rgba(164, 138, 255, 0.18);
+  background: #090f1b;
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
 }
 
 html.dark footer > div > div > div:first-child > a {
@@ -237,84 +221,43 @@ html.dark footer > div > div > div:first-child > a {
 }
 
 html.dark footer > div > div > div:first-child > a img {
-  filter: brightness(1.14) saturate(1.12)
-    drop-shadow(0 0 12px rgba(141, 72, 236, 0.3));
+  mix-blend-mode: lighten;
+  filter: none;
 }
 
-/* Keep hero GIF frame softly tinted on dark indigo */
+/* Hero & portfolio pills */
 html.dark #hero .bg-\[\#F4F2FF\] {
-  background-color: #1a074c;
-  border-color: rgba(164, 138, 255, 0.32);
-  box-shadow: 0 28px 70px -20px rgba(74, 35, 202, 0.65);
+  background-color: #141c2d;
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow: 0 28px 70px -20px rgba(2, 6, 23, 0.72);
 }
 
-/* Keep portfolio metric pills readable on images */
 html.dark #portfolio span.bg-white\/95,
 html.dark main span.bg-white\/95 {
-  background-color: rgba(19, 4, 58, 0.92);
-  color: #c4b5fd;
-  border-color: rgba(164, 138, 255, 0.35);
+  background-color: rgba(15, 23, 42, 0.92);
+  color: #93c5fd;
+  border-color: rgba(148, 163, 184, 0.25);
 }
 
-/* Modal & Mobile drawer */
+/* Dropdown & mobile drawer */
 html.dark header .lg\:hidden.absolute {
-  background-color: rgba(15, 3, 48, 0.98);
-  border-bottom-color: rgba(164, 138, 255, 0.22);
+  background-color: rgba(15, 23, 42, 0.98);
+  border-bottom-color: rgba(148, 163, 184, 0.16);
 }
 
 html.dark .bg-white.border.border-border-soft.rounded-\[14px\] {
-  background-color: rgba(21, 5, 65, 0.98);
-  border-color: rgba(164, 138, 255, 0.26);
+  background-color: #141c2d;
+  border-color: rgba(148, 163, 184, 0.2);
 }
 
-/* 3D Glass Carousel in dark mode */
-html.dark .ats-glass-card {
-  background: linear-gradient(
-    145deg,
-    rgba(46, 16, 128, 0.72) 0%,
-    rgba(22, 6, 72, 0.78) 56%,
-    rgba(18, 28, 92, 0.76) 100%
-  );
-  border-color: rgba(196, 176, 255, 0.28);
-  box-shadow:
-    0 24px 52px -18px rgba(4, 0, 20, 0.72),
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
-    inset 0 -1px 0 rgba(141, 72, 236, 0.24);
-}
-
-html.dark .ats-glass-card::before {
-  background: linear-gradient(
-    145deg,
-    rgba(255, 255, 255, 0.36) 0%,
-    var(--card-accent, rgba(168, 107, 255, 0.48)) 52%,
-    rgba(255, 255, 255, 0.16) 100%
-  );
-}
-
-html.dark .ats-glass-card-active {
-  box-shadow:
-    0 34px 72px -18px var(--card-glow, rgba(74, 35, 202, 0.65)),
-    0 12px 32px -10px rgba(4, 0, 20, 0.55),
-    inset 0 1px 1px rgba(255, 255, 255, 0.34),
-    inset 0 -1px 0 var(--card-accent-soft, rgba(141, 72, 236, 0.32));
-}
-
-html.dark .ats-glass-control {
-  background: rgba(25, 7, 74, 0.76);
-  border-color: rgba(164, 138, 255, 0.3);
-  box-shadow:
-    0 12px 30px -10px rgba(4, 0, 20, 0.6),
-    inset 0 1px 0 rgba(255, 255, 255, 0.16);
-}
-
+/* Animated headline gradient (sleek blue-indigo-teal like video charts) */
 html.dark .ats-hero-gradient-flow {
   background: linear-gradient(
     90deg,
-    #c084fc 0%,
-    #60a5fa 30%,
-    #22d3ee 55%,
-    #d8b4fe 80%,
-    #c084fc 100%
+    #60a5fa 0%,
+    #818cf8 32%,
+    #2dd4bf 62%,
+    #60a5fa 100%
   );
   background-size: 260% 100%;
   -webkit-background-clip: text;
@@ -322,19 +265,35 @@ html.dark .ats-hero-gradient-flow {
   color: transparent;
 }
 
-html.dark .ats-hero-visual {
-  background: linear-gradient(145deg, #180545 0%, #110b3a 55%, #0e1b4d 100%);
-  border-color: rgba(164, 138, 255, 0.34);
-  box-shadow: 0 28px 72px -20px rgba(74, 35, 202, 0.65);
+/* Hero & WhoWeAre animated visuals */
+html.dark .ats-hero-visual,
+html.dark .ats-infra-visual {
+  background: linear-gradient(145deg, #111827 0%, #162033 55%, #0f172a 100%);
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow: 0 28px 68px -20px rgba(2, 6, 23, 0.72);
 }
 
-html.dark .ats-hero-visual {
-  background: linear-gradient(
-    145deg,
-    #180545 0%,
-    #110b3a 55%,
-    #0e1b4d 100%
-  );
-  border-color: rgba(164, 138, 255, 0.34);
-  box-shadow: 0 28px 72px -20px rgba(74, 35, 202, 0.65);
+html.dark .ats-infra-visual .bg-white\/92,
+html.dark .ats-infra-visual .bg-white\/88,
+html.dark .ats-infra-visual .bg-white\/85 {
+  background-color: rgba(20, 28, 45, 0.94);
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+html.dark .ats-infra-visual .bg-\[\#E6FAFF\] {
+  background-color: rgba(45, 212, 191, 0.16);
+  color: #5eead4;
+}
+
+html.dark .ats-infra-visual .bg-\[\#F3EBFF\] {
+  background-color: rgba(129, 140, 248, 0.2);
+  color: #a5b4fc;
+}
+
+html.dark .ats-infra-visual .text-emerald-600 {
+  color: #34d399;
+}
+
+html.dark #process .ring-white {
+  --tw-ring-color: #0f172a;
 }

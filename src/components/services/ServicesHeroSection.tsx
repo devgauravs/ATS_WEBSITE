@@ -30,15 +30,16 @@ export function ServicesHeroSection() {
           style={{ animationDelay: "120ms" }}
           className="animate-fade-up text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.14] font-extrabold tracking-[-0.03em] text-navy max-w-[780px] mx-auto"
         >
-          End-to-End Digital Solutions for{" "}
-          <span className="ats-hero-gradient-flow">Growing Businesses</span>
+          <span className="ats-hero-gradient-flow">Our Services</span>
         </h1>
         <p
           style={{ animationDelay: "180ms" }}
-          className="animate-fade-up mt-4 text-[16px] sm:text-[17px] leading-[1.65] text-muted max-w-[580px] mx-auto"
+          className="animate-fade-up mt-4 text-[16px] sm:text-[17px] leading-[1.65] text-muted max-w-[720px] mx-auto"
         >
-          From idea validation and UI/UX systems to web, mobile, cloud, and
-          digital marketing—one dedicated partner.
+          Our digital solutions help you grow faster, run your operations more
+          smoothly and give your users a better experience. We stay with you
+          from the first idea and design through development, launch and ongoing
+          support, shaping each project around your business goals.
         </p>
       </Container>
     </section>

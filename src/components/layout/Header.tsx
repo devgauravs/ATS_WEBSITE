@@ -7,7 +7,6 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { MobileNavigation } from "@/components/layout/MobileNavigation";
 import { Navbar } from "@/components/layout/Navbar";
 import { SocialIconMenu, ThemeToggle } from "@/components/shared";
-import { Button } from "@/components/ui";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { closeTransientMenus, toggleMobileMenu } from "@/store/slices/uiSlice";
 
@@ -21,15 +20,6 @@ function HeaderControls({ pathname }: { pathname: string | null }) {
 
       <div className="flex items-center gap-3 shrink-0">
         <ThemeToggle />
-
-        <Button
-          href="/quote"
-          size="sm"
-          showArrow
-          className="hidden sm:inline-flex"
-        >
-          Get a Quote
-        </Button>
 
         <SocialIconMenu className="hidden sm:block" />
 
@@ -68,7 +58,7 @@ function HeaderNav() {
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 h-[82px] bg-white/92 backdrop-blur-md border-b border-border-soft/65">
+    <header className="sticky top-0 z-50 h-[82px] bg-white/88 backdrop-blur-md border-b border-border-soft/80 shadow-[0_6px_24px_-16px_rgba(15,23,42,0.12)]">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 h-full flex items-center justify-between gap-6 lg:gap-10">
         <BrandLogo idSuffix="header" />
         <Suspense fallback={<HeaderControls pathname={null} />}>

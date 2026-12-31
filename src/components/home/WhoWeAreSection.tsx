@@ -1,6 +1,6 @@
-import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
 import { Button, Container, Reveal, SectionHeading } from "@/components/ui";
+import { WhoWeAreVisual } from "@/components/home/WhoWeAreVisual";
 
 const whoWeArePoints = [
   "Bringing new IT solutions to the market.",
@@ -41,15 +41,7 @@ export function WhoWeAreSection() {
             aria-hidden="true"
             className="animate-pulse-glow absolute -inset-4 left-7 rounded-[36px] bg-[radial-gradient(circle_at_30%_30%,rgba(0,213,253,0.18),rgba(157,57,255,0.14)_58%,rgba(244,242,255,0)_100%)]"
           />
-          <div className="group relative z-10 aspect-[16/10] overflow-hidden rounded-[24px] border-4 border-white shadow-[0_24px_54px_-20px_rgba(16,35,75,0.2)]">
-            <Image
-              src="/images/team-collab.jpg"
-              alt="Arthtech Supports engineering and design team collaborating around a laptop"
-              fill
-              sizes="(max-width: 1024px) 100vw, 600px"
-              className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-            />
-          </div>
+          <WhoWeAreVisual />
         </Reveal>
       </Container>
     </section>

@@ -2,21 +2,21 @@
 @import "./dark-theme.css";
 
 :root {
-  /* Brand Colors */
-  --ats-violet: #9d39ff;
-  --ats-violet-deep: #7c2ae8;
-  --ats-primary: #165bf1;
-  --ats-primary-dark: #1046c4;
-  --ats-primary-soft: #efeaff;
-  --ats-secondary: #00c2f3;
-  --ats-cyan: #00c2f3;
-  --ats-navy: #10234b;
-  --ats-light-bg: #f4f2ff;
-  --ats-light-blue: #f2f4ff;
-  --ats-border: #e2e4f8;
+  /* Brand Colors (Video-matched cool slate-blue light theme + ATS logo accents) */
+  --ats-violet: #6366f1;
+  --ats-violet-deep: #4f46e5;
+  --ats-primary: #2563eb;
+  --ats-primary-dark: #1d4ed8;
+  --ats-primary-soft: #e5ecfc;
+  --ats-secondary: #14b8a6;
+  --ats-cyan: #0ea5e9;
+  --ats-navy: #0f172a;
+  --ats-light-bg: #eef3fb;
+  --ats-light-blue: #e8eef7;
+  --ats-border: #dce5f2;
   --ats-muted: #64748b;
   --ats-muted-light: #94a3b8;
-  --ats-surface: #ffffff;
+  --ats-surface: #f2f6fc;
 
   /* Spacing & Radius */
   --ats-container-max: 1200px;
@@ -27,12 +27,10 @@
 
   /* Shadows */
   --ats-shadow-card:
-    0 10px 30px -10px rgba(16, 35, 75, 0.08),
-    0 2px 10px rgba(124, 42, 232, 0.05);
+    0 10px 28px -12px rgba(15, 23, 42, 0.08), 0 2px 8px rgba(37, 99, 235, 0.04);
   --ats-shadow-card-hover:
-    0 18px 40px -12px rgba(124, 42, 232, 0.16),
-    0 4px 14px rgba(0, 194, 243, 0.12);
-  --ats-shadow-btn: 0 10px 24px -6px rgba(91, 59, 245, 0.44);
+    0 18px 38px -12px rgba(15, 23, 42, 0.13), 0 4px 14px rgba(37, 99, 235, 0.1);
+  --ats-shadow-btn: 0 10px 24px -6px rgba(37, 99, 235, 0.38);
 }
 
 @theme inline {
@@ -75,6 +73,19 @@ body {
   overflow-x: clip;
 }
 
+/* Video-matched light mode section canvas so crisp white cards pop cleanly */
+html:not(.dark) section.bg-white,
+html:not(.dark) [class*="from-white"][class*="to-[#F9F8FF]"],
+html:not(.dark) [class*="from-white"][class*="to-[#F6F4FF]"],
+html:not(.dark) [class*="from-[#FAF8FF]"][class*="to-white"] {
+  background: linear-gradient(180deg, #f3f6fc 0%, #ebf1fa 100%);
+}
+
+html:not(.dark) header nav a.font-semibold {
+  background-color: #e5ecfc;
+  color: #1d4ed8;
+}
+
 .shadow-ats-card {
   box-shadow: var(--ats-shadow-card);
 }
@@ -88,55 +99,50 @@ body {
 }
 
 .bg-brand-gradient {
-  background: linear-gradient(100deg, #7c2ae8 0%, #165bf1 55%, #00b8f0 100%);
+  background: linear-gradient(100deg, #4f46e5 0%, #2563eb 54%, #0ea5e9 100%);
 }
 
 .bg-brand-gradient-hover:hover {
-  background: linear-gradient(100deg, #6920cc 0%, #1046c4 55%, #009cd1 100%);
+  background: linear-gradient(100deg, #4338ca 0%, #1d4ed8 54%, #0284c7 100%);
 }
 
 .bg-icon-soft {
-  background: linear-gradient(135deg, #f3ebff 0%, #e7f0ff 55%, #e1faff 100%);
+  background: linear-gradient(135deg, #eef2ff 0%, #e5ecfc 55%, #e6f7fb 100%);
 }
 
 .hero-bg {
   background:
     radial-gradient(
-      620px 420px at 82% 40%,
-      rgba(0, 213, 253, 0.14) 0%,
-      rgba(22, 91, 241, 0.09) 42%,
-      transparent 72%
+      620px 420px at 82% 38%,
+      rgba(59, 130, 246, 0.11) 0%,
+      rgba(99, 102, 241, 0.06) 44%,
+      transparent 74%
     ),
     radial-gradient(
-      520px 380px at 74% 12%,
-      rgba(157, 57, 255, 0.11) 0%,
-      transparent 68%
-    ),
-    radial-gradient(
-      500px 360px at 14% 18%,
-      rgba(157, 57, 255, 0.05) 0%,
+      520px 360px at 14% 18%,
+      rgba(20, 184, 166, 0.07) 0%,
       transparent 70%
     ),
-    linear-gradient(180deg, #fcfbff 0%, #f1f0ff 58%, #f1f9ff 100%);
+    linear-gradient(180deg, #f5f8fd 0%, #edf2fa 58%, #e9f0fa 100%);
 }
 
 .why-bg {
   background:
     radial-gradient(
       560px 320px at 18% 25%,
-      rgba(157, 57, 255, 0.08) 0%,
+      rgba(99, 102, 241, 0.06) 0%,
       transparent 70%
     ),
     radial-gradient(
       640px 300px at 78% 60%,
-      rgba(0, 213, 253, 0.1) 0%,
+      rgba(20, 184, 166, 0.08) 0%,
       transparent 72%
     ),
-    linear-gradient(180deg, #f7f4ff 0%, #edf6ff 100%);
+    linear-gradient(180deg, #eef3fb 0%, #e7eef8 100%);
 }
 
 .cta-gradient {
-  background: linear-gradient(100deg, #7c2ae8 0%, #165bf1 52%, #00b8f0 100%);
+  background: linear-gradient(100deg, #4f46e5 0%, #2563eb 52%, #0ea5e9 100%);
 }
 
 /* Smooth GPU-accelerated animations */
@@ -227,45 +233,50 @@ body {
   }
 }
 
-/* 3D Glass Carousel (Services) */
+/* 3D Glass Carousel (Services — matched to explorer video) */
 .ats-glass-stage {
-  --glass-shift: 135px;
-  perspective: 1200px;
+  --deck-step-1: 205px;
+  --deck-step-2: 330px;
+  perspective: 1300px;
+  transform-style: preserve-3d;
 }
 
 @media (min-width: 640px) {
   .ats-glass-stage {
-    --glass-shift: 195px;
+    --deck-step-1: 252px;
+    --deck-step-2: 438px;
   }
 }
 
 @media (min-width: 1024px) {
   .ats-glass-stage {
-    --glass-shift: 228px;
+    --deck-step-1: 274px;
+    --deck-step-2: 500px;
   }
 }
 
 .ats-glass-card {
-  position: relative;
+  position: absolute;
+  left: 50%;
+  top: 50%;
   background: linear-gradient(
     145deg,
-    rgba(255, 255, 255, 0.92) 0%,
-    rgba(244, 242, 255, 0.84) 55%,
-    rgba(232, 247, 255, 0.88) 100%
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(244, 247, 253, 0.96) 54%,
+    rgba(235, 242, 252, 0.96) 100%
   );
-  backdrop-filter: blur(12px) saturate(140%);
-  -webkit-backdrop-filter: blur(12px) saturate(140%);
-  border: 1px solid rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #dce5f2;
   box-shadow:
-    0 20px 42px -18px rgba(16, 35, 75, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    0 22px 44px -18px rgba(15, 23, 42, 0.14),
+    inset 0 1px 1px rgba(255, 255, 255, 1),
+    inset 0 -1px 1px rgba(37, 99, 235, 0.06);
   transition:
-    transform 0.58s cubic-bezier(0.25, 1, 0.5, 1),
-    opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1),
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.45s ease;
-  will-change: transform, opacity;
   backface-visibility: hidden;
-  transform-style: preserve-3d;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 .ats-glass-card::before {
@@ -273,38 +284,89 @@ body {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  padding: 1px;
-  background: linear-gradient(
-    145deg,
-    rgba(255, 255, 255, 0.96) 0%,
-    var(--card-glow, rgba(157, 57, 255, 0.24)) 50%,
-    rgba(255, 255, 255, 0.72) 100%
-  );
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
+  border: 1px solid var(--card-accent-soft, rgba(124, 42, 232, 0.2));
   pointer-events: none;
-  transition: background 0.6s ease;
+  z-index: 25;
 }
 
 .ats-glass-card-active {
+  border-color: rgba(255, 255, 255, 1);
   box-shadow:
-    0 34px 66px -22px var(--card-glow, rgba(124, 42, 232, 0.28)),
-    0 12px 28px -12px rgba(16, 35, 75, 0.14),
-    inset 0 1px 1px rgba(255, 255, 255, 1),
-    inset 0 -1px 0 var(--card-accent-soft, rgba(124, 42, 232, 0.12));
+    0 34px 68px -20px var(--card-glow, rgba(124, 42, 232, 0.28)),
+    0 14px 30px -14px rgba(16, 35, 75, 0.14),
+    inset 0 1.5px 1px rgba(255, 255, 255, 1),
+    inset 0 -1px 1px var(--card-accent-soft, rgba(124, 42, 232, 0.16));
 }
 
-.ats-glass-control {
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(16px) saturate(160%);
-  -webkit-backdrop-filter: blur(16px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.95);
+.ats-glass-control,
+.ats-glass-bar {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(244, 242, 255, 0.72) 100%
+  );
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(226, 228, 248, 0.95);
   box-shadow:
     0 12px 30px -10px rgba(16, 35, 75, 0.12),
-    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.ats-glass-chip {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(226, 228, 248, 0.95);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+html.dark .ats-glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 32, 51, 0.94) 0%,
+    rgba(17, 25, 42, 0.96) 58%,
+    rgba(15, 23, 42, 0.96) 100%
+  );
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow:
+    0 24px 50px -18px rgba(2, 6, 23, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+html.dark .ats-glass-card-active {
+  border-color: rgba(96, 165, 250, 0.48);
+  box-shadow:
+    0 32px 66px -18px rgba(2, 6, 23, 0.8),
+    0 12px 32px -12px rgba(59, 130, 246, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+html.dark .ats-glass-bar {
+  background: linear-gradient(
+    145deg,
+    rgba(20, 28, 45, 0.88) 0%,
+    rgba(15, 23, 42, 0.82) 100%
+  );
+  border-color: rgba(148, 163, 184, 0.2);
+  box-shadow:
+    0 14px 34px -12px rgba(2, 6, 23, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+html.dark .ats-glass-chip {
+  background: rgba(30, 41, 59, 0.82);
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html.dark .ats-glass-bar button {
+  background-color: rgba(30, 41, 59, 0.86);
+  color: #f8fafc;
+}
+
+html.dark .ats-glass-bar button:hover {
+  background-color: rgba(59, 130, 246, 0.26);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -390,8 +452,8 @@ body {
 html.dark .ats-btn-fill::before {
   background: linear-gradient(
     100deg,
-    rgba(141, 72, 236, 0.35) 0%,
-    rgba(70, 112, 224, 0.3) 100%
+    rgba(59, 130, 246, 0.24) 0%,
+    rgba(45, 212, 191, 0.18) 100%
   );
 }
 
@@ -461,11 +523,11 @@ html.dark .ats-btn-fill::before {
 .ats-hero-gradient-flow {
   background: linear-gradient(
     90deg,
-    #7c2ae8 0%,
-    #165bf1 30%,
-    #00c2f3 55%,
-    #9d39ff 80%,
-    #7c2ae8 100%
+    #4f46e5 0%,
+    #2563eb 34%,
+    #0ea5e9 64%,
+    #14b8a6 84%,
+    #4f46e5 100%
   );
   background-size: 260% 100%;
   -webkit-background-clip: text;
@@ -556,5 +618,382 @@ html.dark .ats-btn-fill::before {
   .ats-drift-alt {
     animation: none !important;
     transform: none !important;
+  }
+}
+
+/* Circular reveal transition for ThemeToggle (View Transitions API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* Theme-aware ATS logo swap (zero hydration flash, works inside View Transitions) */
+.ats-logo-light {
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.24));
+}
+
+.ats-logo-dark {
+  display: none;
+}
+
+html.dark .ats-logo-light {
+  display: none;
+}
+
+html.dark .ats-logo-dark {
+  display: block;
+}
+
+html.ats-theme-shrinking::view-transition-old(root) {
+  z-index: 9999;
+}
+
+html.ats-theme-shrinking::view-transition-new(root) {
+  z-index: 1;
+}
+
+/* Sequential Discover → Design → Develop → Deliver fill animation */
+@keyframes ats-process-line-fill {
+  0%,
+  4% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  24% {
+    transform: scaleX(0.33);
+    opacity: 1;
+  }
+  44% {
+    transform: scaleX(0.66);
+    opacity: 1;
+  }
+  64%,
+  86% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  96%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+@keyframes ats-step-fill-1 {
+  0%,
+  2% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  10%,
+  86% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96%,
+  100% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes ats-step-fill-2 {
+  0%,
+  20% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  28%,
+  86% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96%,
+  100% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes ats-step-fill-3 {
+  0%,
+  40% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  48%,
+  86% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96%,
+  100% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes ats-step-fill-4 {
+  0%,
+  60% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  68%,
+  86% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96%,
+  100% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes ats-step-icon-color-1 {
+  0%,
+  2%,
+  96%,
+  100% {
+    color: var(--ats-primary);
+  }
+  10%,
+  86% {
+    color: #ffffff;
+  }
+}
+
+@keyframes ats-step-icon-color-2 {
+  0%,
+  20%,
+  96%,
+  100% {
+    color: var(--ats-primary);
+  }
+  28%,
+  86% {
+    color: #ffffff;
+  }
+}
+
+@keyframes ats-step-icon-color-3 {
+  0%,
+  40%,
+  96%,
+  100% {
+    color: var(--ats-primary);
+  }
+  48%,
+  86% {
+    color: #ffffff;
+  }
+}
+
+@keyframes ats-step-icon-color-4 {
+  0%,
+  60%,
+  96%,
+  100% {
+    color: var(--ats-primary);
+  }
+  68%,
+  86% {
+    color: #ffffff;
+  }
+}
+
+.ats-process-fill {
+  transform-origin: left center;
+  animation: ats-process-line-fill 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ats-step-fill-0 {
+  animation: ats-step-fill-1 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.ats-step-fill-1 {
+  animation: ats-step-fill-2 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.ats-step-fill-2 {
+  animation: ats-step-fill-3 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.ats-step-fill-3 {
+  animation: ats-step-fill-4 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ats-step-icon-0 {
+  animation: ats-step-icon-color-1 6s ease infinite;
+}
+.ats-step-icon-1 {
+  animation: ats-step-icon-color-2 6s ease infinite;
+}
+.ats-step-icon-2 {
+  animation: ats-step-icon-color-3 6s ease infinite;
+}
+.ats-step-icon-3 {
+  animation: ats-step-icon-color-4 6s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ats-process-fill,
+  .ats-step-fill-0,
+  .ats-step-fill-1,
+  .ats-step-fill-2,
+  .ats-step-fill-3,
+  .ats-step-icon-0,
+  .ats-step-icon-1,
+  .ats-step-icon-2,
+  .ats-step-icon-3 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    color: #ffffff !important;
+  }
+}
+
+/* Sequential Selected Work Card Spotlight Animation */
+@keyframes ats-work-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    box-shadow: var(--ats-shadow-card);
+    border-color: var(--ats-border);
+  }
+  16%,
+  32% {
+    transform: translate3d(0, -8px, 0);
+    box-shadow:
+      0 24px 48px -14px rgba(124, 42, 232, 0.24),
+      0 8px 20px -8px rgba(0, 194, 243, 0.18);
+    border-color: rgba(157, 57, 255, 0.38);
+  }
+}
+
+@keyframes ats-work-arrow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  16%,
+  32% {
+    transform: translate3d(4px, 0, 0) scale(1.08);
+  }
+}
+
+@keyframes ats-work-sheen {
+  0%,
+  10% {
+    left: -110%;
+    opacity: 0;
+  }
+  16% {
+    opacity: 1;
+  }
+  30% {
+    left: 140%;
+    opacity: 0.9;
+  }
+  34%,
+  100% {
+    left: 140%;
+    opacity: 0;
+  }
+}
+
+.ats-work-card {
+  animation: ats-work-float 6.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ats-work-card-0 {
+  animation-delay: 0s;
+}
+.ats-work-card-1 {
+  animation-delay: 2.2s;
+}
+.ats-work-card-2 {
+  animation-delay: 4.4s;
+}
+
+.ats-work-card:hover {
+  animation-play-state: paused;
+}
+
+.ats-work-arrow {
+  animation: ats-work-arrow 6.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ats-work-arrow-0 {
+  animation-delay: 0s;
+}
+.ats-work-arrow-1 {
+  animation-delay: 2.2s;
+}
+.ats-work-arrow-2 {
+  animation-delay: 4.4s;
+}
+
+.ats-work-sheen {
+  position: absolute;
+  top: 0;
+  left: -110%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  pointer-events: none;
+  animation: ats-work-sheen 6.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ats-work-sheen-0 {
+  animation-delay: 0s;
+}
+.ats-work-sheen-1 {
+  animation-delay: 2.2s;
+}
+.ats-work-sheen-2 {
+  animation-delay: 4.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ats-work-card,
+  .ats-work-arrow,
+  .ats-work-sheen {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Smooth animated connection lines for Who We Are infrastructure visual */
+@keyframes ats-dash-flow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ats-flow-line {
+  animation: ats-dash-flow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ats-flow-line {
+    animation: none !important;
   }
 }

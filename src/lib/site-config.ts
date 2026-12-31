@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
   socials: {
     upwork: "https://www.upwork.com/agencies/1240171266135953408/",
     whatsapp: "https://wa.link/nd4o1b",
-    linkedin: "https://www.linkedin.com/company/arthtechsupports/",
+    linkedin: "https://www.linkedin.com/company/arthtechsupports1/home/",
     instagram: "https://www.instagram.com/arthtechsupports/",
     facebook: "https://www.facebook.com/arthtechsupports",
     youtube: "https://www.youtube.com/@ArthtechSupports",
