@@ -28,11 +28,13 @@ export type ButtonProps = ButtonAsLink | ButtonAsButton;
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "text-white bg-brand-gradient bg-brand-gradient-hover shadow-ats-btn",
+    "ats-btn-fx ats-btn-shine ats-btn-glow text-white bg-brand-gradient bg-brand-gradient-hover shadow-ats-btn",
   secondary:
-    "ats-btn-secondary bg-white text-navy border border-[#D4D7F5] hover:border-violet-deep hover:text-primary",
-  white: "ats-btn-white bg-white text-primary hover:bg-[#F6F4FF] shadow-md",
-  ghost: "bg-transparent text-navy hover:bg-light-blue hover:text-primary",
+    "ats-btn-fx ats-btn-fill ats-btn-secondary bg-white text-navy border border-[#D4D7F5] hover:border-violet-deep hover:text-primary hover:shadow-[0_10px_22px_-10px_rgba(124,42,232,0.28)]",
+  white:
+    "ats-btn-fx ats-btn-shine ats-btn-white bg-white text-primary hover:bg-[#F6F4FF] shadow-md hover:shadow-[0_14px_28px_-8px_rgba(16,35,75,0.28)]",
+  ghost:
+    "ats-btn-fx ats-btn-underline bg-transparent text-navy hover:bg-light-blue hover:text-primary",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
@@ -57,7 +59,7 @@ export function Button(props: ButtonProps) {
     );
 
   const classes = cn(
-    "group items-center justify-center gap-2 rounded-full font-semibold whitespace-nowrap transition-all hover:-translate-y-px cursor-pointer",
+    "group items-center justify-center rounded-full font-semibold whitespace-nowrap cursor-pointer",
     !hasCustomDisplay && "inline-flex",
     variantClasses[variant],
     sizeClasses[size],
@@ -65,12 +67,12 @@ export function Button(props: ButtonProps) {
   );
 
   const content = (
-    <>
+    <span className="relative z-10 inline-flex items-center gap-2">
       {children}
       {showArrow && (
-        <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+        <ArrowRight className="w-4 h-4 transition-transform duration-300 ease-out group-hover:translate-x-1" />
       )}
-    </>
+    </span>
   );
 
   if (typeof props.href === "string") {

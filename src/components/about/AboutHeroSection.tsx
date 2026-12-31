@@ -15,12 +15,13 @@ export function AboutHeroSection() {
             <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
           </div>
           <h1 className="text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.14] font-extrabold tracking-[-0.03em] text-navy">
-            Building Digital Products With Purpose &amp; Precision
+            Best Talent, Competitive Cost, Incredible IT Service Infrastructure
           </h1>
           <p className="mt-4 text-[16px] sm:text-[17px] leading-[1.65] text-muted max-w-[540px]">
-            Founded in Mohali, India, Arthtech Supports helps startups and
-            growing enterprises build scalable web, mobile, design, and digital
-            marketing solutions worldwide.
+            Arthtech Supports is an established software development company
+            with proficient and seasoned developers, designers, package
+            engineers, technology consultants and online marketers who work to
+            deliver the results our clients need.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3.5">
             <Button href="/contact" showArrow>

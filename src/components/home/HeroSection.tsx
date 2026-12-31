@@ -1,5 +1,8 @@
-import Image from "next/image";
+import { HeroTechVisual } from "@/components/home/HeroTechVisual";
 import { Button, Container } from "@/components/ui";
+
+const heroLeadWords = ["Build", "Digital", "Products"];
+const heroAccentWords = ["That", "Move", "Your", "Business", "Forward"];
 
 export function HeroSection() {
   return (
@@ -11,7 +14,28 @@ export function HeroSection() {
       <Container className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.04fr_0.96fr] items-center gap-11">
         <div>
           <h1 className="animate-fade-up text-[36px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-extrabold tracking-[-0.03em] text-navy max-w-[560px]">
-            Build Digital Products That Move Your Business Forward
+            {heroLeadWords.map((word, index) => (
+              <span
+                key={word}
+                style={{ animationDelay: `${index * 160}ms` }}
+                className="ats-hero-word mr-[0.26em]"
+              >
+                {word}
+              </span>
+            ))}
+            <span className="block sm:inline">
+              {heroAccentWords.map((word, index) => (
+                <span
+                  key={word}
+                  style={{
+                    animationDelay: `${(index + heroLeadWords.length) * 160}ms`,
+                  }}
+                  className="ats-hero-word ats-hero-gradient-flow mr-[0.26em]"
+                >
+                  {word}
+                </span>
+              ))}
+            </span>
           </h1>
           <p
             style={{ animationDelay: "100ms" }}
@@ -34,16 +58,8 @@ export function HeroSection() {
         </div>
 
         <div style={{ animationDelay: "160ms" }} className="animate-fade-scale">
-          <div className="animate-float relative aspect-[16/9.8] overflow-hidden rounded-[28px] bg-[#F4F2FF] border border-white/95 shadow-[0_28px_60px_-24px_rgba(124,42,232,0.24)]">
-            <Image
-              src="/images/Animated Tech App Dashboard Loop.gif"
-              alt="Animated illustration showing modern web laptop, mobile app, cloud, and analytics interfaces"
-              fill
-              priority
-              unoptimized
-              sizes="(max-width: 1024px) 100vw, 560px"
-              className="object-cover object-center"
-            />
+          <div className="animate-float">
+            <HeroTechVisual />
           </div>
         </div>
       </Container>

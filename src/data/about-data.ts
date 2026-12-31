@@ -19,52 +19,45 @@ export interface CoreValueItem {
 }
 
 export const ABOUT_STATS: AboutStat[] = [
-  { id: "experience", value: "8+", label: "Years Experience" },
-  { id: "projects", value: "10K+", label: "Projects Delivered" },
+  { id: "experience", value: "10+", label: "Years Experience" },
+  { id: "projects", value: "120+", label: "Projects Delivered" },
   { id: "clients", value: "Global", label: "Client Base" },
   { id: "support", value: "24/7", label: "Dedicated Support" },
 ];
 
 export const MISSION_VISION: MissionVisionItem[] = [
   {
-    id: "mission",
-    title: "Our Mission",
+    id: "trusted-partner",
+    title: "Your Trusted Partner",
     description:
-      "To empower businesses with reliable, human-centered digital products that accelerate measurable growth and simplify operations.",
+      "Arthtech Supports is built on a bedrock of trust and integrity.",
     icon: "target",
   },
   {
-    id: "vision",
-    title: "Our Vision",
-    description:
-      "To be the most trusted long-term IT partner for ambitious teams across India and global markets.",
+    id: "startup-solution",
+    title: "Startup IT Solution & Business Development",
+    description: "We've got you covered while you focus on your business.",
     icon: "sparkles",
   },
 ];
 
 export const CORE_VALUES: CoreValueItem[] = [
   {
-    id: "transparency",
+    id: "simplicity",
     number: "01",
-    title: "Transparency",
-    description: "Clear milestones & honest updates.",
+    title: "Simplicity",
+    description: "We are consultants in custom web development.",
   },
   {
-    id: "quality",
+    id: "social-good",
     number: "02",
-    title: "Quality First",
-    description: "Clean, tested, scalable code.",
+    title: "Social Good",
+    description: "Custom web application development and e-commerce.",
   },
   {
-    id: "ownership",
+    id: "trust-partner",
     number: "03",
-    title: "Ownership",
-    description: "Your success is our benchmark.",
-  },
-  {
-    id: "innovation",
-    number: "04",
-    title: "Innovation",
-    description: "Modern tools without hype.",
+    title: "Trust Partner",
+    description: "Website development and content management systems.",
   },
 ];

@@ -21,10 +21,10 @@ export interface ProcessStep {
 }
 
 export const TRUST_METRICS: TrustMetric[] = [
-  { id: "experience", value: "8+", label: "Years Experience", icon: "users" },
+  { id: "experience", value: "10+", label: "Years Experience", icon: "users" },
   {
     id: "projects",
-    value: "10K+",
+    value: "120+",
     label: "Projects Delivered",
     icon: "rocket",
   },
@@ -38,28 +38,31 @@ export const HOME_SERVICES: ServiceItem[] = [
     slug: "web-development",
     title: "Web Development",
     description:
-      "Modern and scalable web solutions tailored to your business needs.",
+      "We analyze your business ideas and craft website layouts and page designs according to the target audience.",
     iconName: "code",
   },
   {
     id: "mobile-dev",
     slug: "mobile-development",
     title: "Mobile App Development",
-    description: "High-performance mobile apps engineered for Android & iOS.",
+    description:
+      "Our innovative experts provide 360-degree solutions for your Android and iOS app development.",
     iconName: "smartphone",
   },
   {
     id: "ui-ux",
     slug: "ui-ux-design",
     title: "UI/UX Design",
-    description: "Engaging and intuitive product designs that delight users.",
+    description:
+      "Enhance your customers' experience with an interactive look and feel. Our team crafts prototypes and gets them approved.",
     iconName: "palette",
   },
   {
     id: "digital-marketing",
     slug: "digital-marketing",
     title: "Digital Marketing",
-    description: "Grow your brand with measurable, result-driven strategies.",
+    description:
+      "Leveraging the best technology, we provide proven marketing strategies to rank your business in top results.",
     iconName: "megaphone",
   },
 ];

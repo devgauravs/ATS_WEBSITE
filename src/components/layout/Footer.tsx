@@ -91,7 +91,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-border-soft py-4.5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-muted">
-          <span>© 2026 {SITE_CONFIG.name}. All rights reserved.</span>
+          <span>© 2018 - 2027 {SITE_CONFIG.name}. All rights reserved.</span>
           <div className="flex items-center flex-wrap justify-center gap-3.5">
             {LEGAL_LINKS.map((link, index) => (
               <span

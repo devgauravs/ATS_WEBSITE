@@ -53,7 +53,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
       title={isDark ? "Switch to light mode" : "Switch to dark mode"}
       className={cn(
-        "ats-theme-toggle shrink-0 w-10 h-10 rounded-full border border-border-soft bg-white text-navy hover:bg-light-blue inline-flex items-center justify-center transition-all hover:-translate-y-px cursor-pointer",
+        "ats-theme-toggle ats-btn-fx ats-icon-rotate shrink-0 w-10 h-10 rounded-full border border-border-soft bg-white text-navy hover:bg-light-blue inline-flex items-center justify-center cursor-pointer",
         className
       )}
     >

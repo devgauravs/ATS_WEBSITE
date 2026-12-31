@@ -37,10 +37,14 @@ html.dark header {
 }
 
 html.dark .ats-header-logo {
-  background: rgba(255, 255, 255, 0.96);
-  border-radius: 12px;
-  padding: 4px 10px;
-  box-shadow: 0 6px 20px -6px rgba(141, 72, 236, 0.45);
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+html.dark .ats-header-logo img {
+  filter: brightness(1.14) saturate(1.12)
+    drop-shadow(0 0 12px rgba(141, 72, 236, 0.3));
 }
 
 html.dark header nav a {
@@ -49,6 +53,7 @@ html.dark header nav a {
 
 html.dark header nav a:hover {
   color: #ffffff;
+  background-color: rgba(141, 72, 236, 0.2);
 }
 
 /* Theme toggle button */
@@ -226,10 +231,14 @@ html.dark footer {
 }
 
 html.dark footer > div > div > div:first-child > a {
-  background: rgba(255, 255, 255, 0.96);
-  border-radius: 12px;
-  padding: 6px 12px;
-  box-shadow: 0 6px 20px -6px rgba(141, 72, 236, 0.4);
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+html.dark footer > div > div > div:first-child > a img {
+  filter: brightness(1.14) saturate(1.12)
+    drop-shadow(0 0 12px rgba(141, 72, 236, 0.3));
 }
 
 /* Keep hero GIF frame softly tinted on dark indigo */
@@ -256,4 +265,76 @@ html.dark header .lg\:hidden.absolute {
 html.dark .bg-white.border.border-border-soft.rounded-\[14px\] {
   background-color: rgba(21, 5, 65, 0.98);
   border-color: rgba(164, 138, 255, 0.26);
+}
+
+/* 3D Glass Carousel in dark mode */
+html.dark .ats-glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(46, 16, 128, 0.72) 0%,
+    rgba(22, 6, 72, 0.78) 56%,
+    rgba(18, 28, 92, 0.76) 100%
+  );
+  border-color: rgba(196, 176, 255, 0.28);
+  box-shadow:
+    0 24px 52px -18px rgba(4, 0, 20, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(141, 72, 236, 0.24);
+}
+
+html.dark .ats-glass-card::before {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.36) 0%,
+    var(--card-accent, rgba(168, 107, 255, 0.48)) 52%,
+    rgba(255, 255, 255, 0.16) 100%
+  );
+}
+
+html.dark .ats-glass-card-active {
+  box-shadow:
+    0 34px 72px -18px var(--card-glow, rgba(74, 35, 202, 0.65)),
+    0 12px 32px -10px rgba(4, 0, 20, 0.55),
+    inset 0 1px 1px rgba(255, 255, 255, 0.34),
+    inset 0 -1px 0 var(--card-accent-soft, rgba(141, 72, 236, 0.32));
+}
+
+html.dark .ats-glass-control {
+  background: rgba(25, 7, 74, 0.76);
+  border-color: rgba(164, 138, 255, 0.3);
+  box-shadow:
+    0 12px 30px -10px rgba(4, 0, 20, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+html.dark .ats-hero-gradient-flow {
+  background: linear-gradient(
+    90deg,
+    #c084fc 0%,
+    #60a5fa 30%,
+    #22d3ee 55%,
+    #d8b4fe 80%,
+    #c084fc 100%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.dark .ats-hero-visual {
+  background: linear-gradient(145deg, #180545 0%, #110b3a 55%, #0e1b4d 100%);
+  border-color: rgba(164, 138, 255, 0.34);
+  box-shadow: 0 28px 72px -20px rgba(74, 35, 202, 0.65);
+}
+
+html.dark .ats-hero-visual {
+  background: linear-gradient(
+    145deg,
+    #180545 0%,
+    #110b3a 55%,
+    #0e1b4d 100%
+  );
+  border-color: rgba(164, 138, 255, 0.34);
+  box-shadow: 0 28px 72px -20px rgba(74, 35, 202, 0.65);
 }

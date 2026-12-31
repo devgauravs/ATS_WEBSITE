@@ -67,7 +67,7 @@ export function SocialIconMenu({ className }: { className?: string }) {
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
-        className="ats-social-trigger h-10 px-4 rounded-full bg-[#13054E] hover:bg-[#1E0970] text-white text-[13.5px] font-semibold whitespace-nowrap inline-flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(19,5,78,0.42)] transition-all hover:-translate-y-px cursor-pointer"
+        className="ats-social-trigger ats-btn-fx ats-btn-shine ats-btn-glow h-10 px-4 rounded-full bg-[#13054E] hover:bg-[#1E0970] text-white text-[13.5px] font-semibold whitespace-nowrap inline-flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(19,5,78,0.42)] cursor-pointer"
       >
         Social Icon
       </button>
@@ -82,7 +82,7 @@ export function SocialIconMenu({ className }: { className?: string }) {
             : "opacity-0 -translate-y-1.5 pointer-events-none"
         )}
       >
-        {SOCIAL_MENU_ITEMS.map((item) => (
+        {SOCIAL_MENU_ITEMS.map((item, index) => (
           <a
             key={item.id}
             role="menuitem"
@@ -90,8 +90,12 @@ export function SocialIconMenu({ className }: { className?: string }) {
             target={item.external ? "_blank" : undefined}
             rel={item.external ? "noreferrer" : undefined}
             onClick={() => setOpen(false)}
+            style={{
+              transitionDelay: open ? `${index * 45}ms` : "0ms",
+            }}
             className={cn(
-              "inline-flex items-center justify-center gap-2.5 min-w-[148px] px-4 py-2 rounded-full text-[13px] font-semibold text-white whitespace-nowrap shadow-[0_8px_18px_-6px_rgba(19,24,39,0.35)] transition-all hover:-translate-x-1 hover:scale-[1.03]",
+              "inline-flex items-center justify-center gap-2.5 min-w-[154px] px-4 py-2 rounded-full text-[13px] font-semibold text-white whitespace-nowrap shadow-[0_8px_18px_-6px_rgba(19,24,39,0.35)] transition-all duration-200 hover:-translate-x-1 hover:scale-[1.03]",
+              open ? "opacity-100 translate-x-0" : "opacity-0 translate-x-3",
               item.className
             )}
           >
