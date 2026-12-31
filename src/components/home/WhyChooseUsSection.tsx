@@ -48,7 +48,7 @@ export function WhyChooseUsSection() {
                     index > 0 && "md:border-l md:border-border-soft"
                   )}
                 >
-                  <div className="w-[52px] h-[52px] rounded-[16px] bg-gradient-to-br from-[#EAF3FF] to-[#DCF0FF] text-primary flex items-center justify-center mx-auto mb-3.5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:scale-105">
+                  <div className="w-[52px] h-[52px] rounded-[16px] bg-icon-soft text-primary flex items-center justify-center mx-auto mb-3.5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:scale-105">
                     <Icon className="w-6 h-6" />
                   </div>
                   <h4 className="text-[15px] leading-[21px] font-bold text-navy">

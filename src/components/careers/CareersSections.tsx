@@ -36,7 +36,7 @@ export function CareersPerksSection() {
                 padding="md"
                 className="text-center"
               >
-                <div className="w-[52px] h-[52px] rounded-[15px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mx-auto mb-3.5">
+                <div className="w-[52px] h-[52px] rounded-[15px] bg-icon-soft text-primary flex items-center justify-center mx-auto mb-3.5">
                   <Icon className="w-6 h-6" />
                 </div>
                 <h2 className="text-[17px] font-bold text-navy">

@@ -6,7 +6,7 @@ export function HeroSection() {
     <section id="hero" className="relative hero-bg overflow-hidden pt-14 pb-24">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-44 -right-28 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(23,105,232,0.12)_0%,rgba(255,255,255,0)_70%)] animate-pulse-glow"
+        className="pointer-events-none absolute -top-44 -right-28 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(157,57,255,0.16)_0%,rgba(0,213,253,0.1)_46%,rgba(255,255,255,0)_72%)] animate-pulse-glow"
       />
       <Container className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.04fr_0.96fr] items-center gap-11">
         <div>
@@ -34,7 +34,7 @@ export function HeroSection() {
         </div>
 
         <div style={{ animationDelay: "160ms" }} className="animate-fade-scale">
-          <div className="animate-float relative aspect-[16/9.8] overflow-hidden rounded-[28px] bg-[#EAF3FF] border border-white/90 shadow-[0_28px_60px_-24px_rgba(23,105,232,0.25)]">
+          <div className="animate-float relative aspect-[16/9.8] overflow-hidden rounded-[28px] bg-[#F4F2FF] border border-white/95 shadow-[0_28px_60px_-24px_rgba(124,42,232,0.24)]">
             <Image
               src="/images/Animated Tech App Dashboard Loop.gif"
               alt="Animated illustration showing modern web laptop, mobile app, cloud, and analytics interfaces"

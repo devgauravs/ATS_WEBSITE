@@ -6,7 +6,7 @@ interface SocialLinksProps {
 }
 
 const iconButtonClass =
-  "w-[34px] h-[34px] rounded-[9px] bg-primary text-white flex items-center justify-center hover:bg-primary-dark hover:-translate-y-0.5 transition-all";
+  "w-[34px] h-[34px] rounded-[9px] bg-brand-gradient bg-brand-gradient-hover text-white flex items-center justify-center hover:-translate-y-0.5 transition-all";
 
 export function SocialLinks({ className }: SocialLinksProps) {
   return (

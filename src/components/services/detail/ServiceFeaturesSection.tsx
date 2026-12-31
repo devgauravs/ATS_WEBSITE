@@ -53,7 +53,7 @@ export function ServiceFeaturesSection({
 
             return (
               <Card key={feature.title} interactive padding="lg">
-                <div className="w-[52px] h-[52px] rounded-[15px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-4">
+                <div className="w-[52px] h-[52px] rounded-[15px] bg-icon-soft text-primary flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6" />
                 </div>
                 <h3 className="text-[19px] font-bold text-navy mb-2">

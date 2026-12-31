@@ -27,7 +27,7 @@ export default function QuotePage() {
           <div className="flex flex-col gap-5">
             <Card
               padding="lg"
-              className="bg-gradient-to-b from-[#F5F9FF] to-white"
+              className="bg-gradient-to-b from-[#FAF8FF] to-white"
             >
               <h2 className="text-[19px] font-bold text-navy mb-3.5">
                 What Happens Next?
@@ -49,7 +49,7 @@ export default function QuotePage() {
             </Card>
 
             <Card padding="md">
-              <div className="w-12 h-12 rounded-[14px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-3">
+              <div className="w-12 h-12 rounded-[14px] bg-icon-soft text-primary flex items-center justify-center mb-3">
                 <ShieldCheck className="w-6 h-6" />
               </div>
               <h3 className="text-[17px] font-bold text-navy">NDA Available</h3>

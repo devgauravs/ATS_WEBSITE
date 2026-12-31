@@ -37,9 +37,9 @@ export function ServicesSection() {
                 <Card
                   interactive
                   padding="none"
-                  className="group h-full bg-gradient-to-b from-[#F8FBFF] to-white px-6 py-8 text-center rounded-[22px]"
+                  className="group h-full bg-gradient-to-b from-[#FAF8FF] to-white px-6 py-8 text-center rounded-[22px]"
                 >
-                  <div className="w-[62px] h-[62px] rounded-[18px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mx-auto mb-5 transition-transform duration-200 group-hover:scale-110 group-hover:-rotate-3">
+                  <div className="w-[62px] h-[62px] rounded-[18px] bg-icon-soft text-primary flex items-center justify-center mx-auto mb-5 transition-transform duration-200 group-hover:scale-110 group-hover:-rotate-3">
                     <Icon className="w-7 h-7" />
                   </div>
                   <h3 className="text-[18.5px] leading-[25px] font-bold text-navy mb-2.5">

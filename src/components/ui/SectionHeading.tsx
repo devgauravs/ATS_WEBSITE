@@ -33,10 +33,10 @@ export function SectionHeading({
           )}
         >
           {centered && (
-            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-primary to-cyan" />
+            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
           )}
           <span>{eyebrow}</span>
-          <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-primary to-cyan" />
+          <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
         </div>
       )}
       <h2 className="text-[30px] md:text-[36px] leading-[1.2] font-extrabold tracking-[-0.025em] text-navy">

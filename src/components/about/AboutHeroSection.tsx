@@ -12,7 +12,7 @@ export function AboutHeroSection() {
           />
           <div className="inline-flex items-center gap-2.5 text-[12px] font-bold uppercase tracking-[0.08em] text-primary mb-3">
             <span>Who We Are</span>
-            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-primary to-cyan" />
+            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
           </div>
           <h1 className="text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.14] font-extrabold tracking-[-0.03em] text-navy">
             Building Digital Products With Purpose &amp; Precision

@@ -21,7 +21,7 @@ export function ServiceDetailHero({ service }: ServiceDetailHeroProps) {
           />
           <div className="inline-flex items-center gap-2.5 text-[12px] font-bold uppercase tracking-[0.08em] text-primary mb-3">
             <span>{service.eyebrow}</span>
-            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-primary to-cyan" />
+            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
           </div>
           <h1 className="text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.14] font-extrabold tracking-[-0.03em] text-navy">
             {service.name}
@@ -39,7 +39,7 @@ export function ServiceDetailHero({ service }: ServiceDetailHeroProps) {
           </div>
         </div>
 
-        <div className="relative aspect-[16/10] rounded-[24px] overflow-hidden border-4 border-white shadow-[0_26px_56px_-22px_rgba(23,105,232,0.24)] bg-light-blue">
+        <div className="relative aspect-[16/10] rounded-[24px] overflow-hidden border-4 border-white shadow-[0_26px_56px_-22px_rgba(124,42,232,0.24)] bg-light-blue">
           <Image
             src={service.heroImage}
             alt={service.name}

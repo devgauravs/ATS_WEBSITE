@@ -17,7 +17,7 @@ export function CtaBannerSection({
     <section id="cta" className="pt-5 pb-16 bg-white">
       <Container>
         <Reveal direction="scale">
-          <div className="group relative overflow-hidden cta-gradient rounded-[22px] px-7 sm:px-12 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-7 shadow-[0_22px_48px_-18px_rgba(23,105,232,0.48)]">
+          <div className="group relative overflow-hidden cta-gradient rounded-[22px] px-7 sm:px-12 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-7 shadow-[0_22px_48px_-18px_rgba(124,42,232,0.44)]">
             <div
               aria-hidden="true"
               className="animate-pulse-glow pointer-events-none absolute -top-36 right-[18%] h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.22)_0%,rgba(255,255,255,0)_70%)]"

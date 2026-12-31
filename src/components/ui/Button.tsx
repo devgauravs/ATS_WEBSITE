@@ -28,10 +28,10 @@ export type ButtonProps = ButtonAsLink | ButtonAsButton;
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "text-white bg-gradient-to-r from-[#1769E8] to-[#1D7CF2] hover:from-[#1055C4] hover:to-[#1769E8] shadow-ats-btn",
+    "text-white bg-brand-gradient bg-brand-gradient-hover shadow-ats-btn",
   secondary:
-    "bg-white text-navy border border-[#CBD9EE] hover:border-primary hover:text-primary",
-  white: "bg-white text-primary hover:bg-[#F4F9FF] shadow-md",
+    "bg-white text-navy border border-[#D4D7F5] hover:border-violet-deep hover:text-primary",
+  white: "bg-white text-primary hover:bg-[#F6F4FF] shadow-md",
   ghost: "bg-transparent text-navy hover:bg-light-blue hover:text-primary",
 };
 

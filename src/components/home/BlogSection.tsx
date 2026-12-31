@@ -32,7 +32,7 @@ export function BlogSection() {
                   <h3 className="text-[14.5px] leading-[20px] font-bold text-navy mb-3 flex-1">
                     {post.title}
                   </h3>
-                  <div className="flex items-center justify-between gap-2 text-[11px] text-muted border-t border-[#EEF4FC] pt-2.5">
+                  <div className="flex items-center justify-between gap-2 text-[11px] text-muted border-t border-border-soft pt-2.5">
                     <span className="inline-flex items-center gap-1 whitespace-nowrap">
                       <Calendar className="w-3 h-3" />
                       {post.date}

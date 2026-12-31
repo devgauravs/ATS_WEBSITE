@@ -44,7 +44,7 @@ export function PortfolioSection() {
                   </div>
                   <span
                     aria-hidden="true"
-                    className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 shadow-[0_6px_14px_-4px_rgba(23,105,232,0.45)] transition-all group-hover:bg-primary-dark group-hover:translate-x-1"
+                    className="w-9 h-9 rounded-full bg-brand-gradient text-white flex items-center justify-center shrink-0 shadow-[0_6px_16px_-4px_rgba(124,42,232,0.45)] transition-all group-hover:brightness-95 group-hover:translate-x-1"
                   >
                     <ArrowRight className="w-4 h-4" />
                   </span>

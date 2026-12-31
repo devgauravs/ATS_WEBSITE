@@ -43,8 +43,8 @@ export function PortfolioGallerySection() {
                 className={cn(
                   "px-4 py-2 rounded-full text-[13px] font-semibold border transition-all cursor-pointer",
                   isActive
-                    ? "bg-primary text-white border-primary shadow-ats-btn"
-                    : "bg-white text-muted border-border-soft hover:border-primary/40 hover:text-primary"
+                    ? "bg-brand-gradient text-white border-transparent shadow-ats-btn"
+                    : "bg-white text-muted border-border-soft hover:border-violet-deep/40 hover:text-primary"
                 )}
               >
                 {filter.label}
@@ -85,7 +85,7 @@ export function PortfolioGallerySection() {
                 </div>
                 <span
                   aria-hidden="true"
-                  className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center shrink-0 shadow-[0_6px_14px_-4px_rgba(23,105,232,0.45)] transition-all group-hover:bg-primary-dark group-hover:translate-x-0.5"
+                  className="w-9 h-9 rounded-full bg-brand-gradient text-white flex items-center justify-center shrink-0 shadow-[0_6px_16px_-4px_rgba(124,42,232,0.45)] transition-all group-hover:brightness-95 group-hover:translate-x-0.5"
                 >
                   <ArrowRight className="w-4 h-4" />
                 </span>

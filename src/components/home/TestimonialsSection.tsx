@@ -17,7 +17,7 @@ export function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="py-16 md:py-[74px] bg-gradient-to-b from-white to-[#F4F8FF] overflow-hidden"
+      className="py-16 md:py-[74px] bg-gradient-to-b from-white to-[#F6F4FF] overflow-hidden"
     >
       <Container className="grid grid-cols-1 lg:grid-cols-[0.72fr_1.28fr] items-center gap-10 lg:gap-11">
         <Reveal direction="left">
@@ -36,7 +36,7 @@ export function TestimonialsSection() {
                   padding="md"
                   className="flex items-start gap-4 min-h-[142px] h-full rounded-[20px]"
                 >
-                  <div className="relative w-[58px] h-[58px] rounded-full overflow-hidden shrink-0 border-[2.5px] border-[#DCEAFF] bg-gradient-to-br from-primary to-cyan flex items-center justify-center text-white font-extrabold text-[19px]">
+                  <div className="relative w-[58px] h-[58px] rounded-full overflow-hidden shrink-0 border-[2.5px] border-primary-soft bg-brand-gradient flex items-center justify-center text-white font-extrabold text-[19px]">
                     {item.avatar ? (
                       <Image
                         src={item.avatar}
@@ -82,8 +82,8 @@ export function TestimonialsSection() {
                   className={cn(
                     "h-2 rounded-full transition-all duration-300 cursor-pointer",
                     isActive
-                      ? "w-6 bg-primary"
-                      : "w-2 bg-[#CBD9EE] hover:bg-primary/50"
+                      ? "w-6 bg-brand-gradient"
+                      : "w-2 bg-[#D4D7F5] hover:bg-violet/50"
                   )}
                 />
               );

@@ -31,7 +31,7 @@ export function TrustMetricsSection() {
                       "lg:border-l lg:border-border-soft border-t sm:border-t-0 border-border-soft/70"
                   )}
                 >
-                  <div className="w-12 h-12 rounded-[14px] bg-gradient-to-br from-[#EBF4FF] to-[#DFF1FF] text-primary flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-110">
+                  <div className="w-12 h-12 rounded-[14px] bg-icon-soft text-primary flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-110">
                     <Icon className="w-6 h-6" />
                   </div>
                   <div>

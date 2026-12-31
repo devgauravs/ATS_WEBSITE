@@ -52,7 +52,7 @@ export function InternshipHeroSection() {
           />
           <div className="inline-flex items-center gap-2.5 text-[12px] font-bold uppercase tracking-[0.08em] text-primary mb-3">
             <span>Industrial Training</span>
-            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-primary to-cyan" />
+            <span className="w-7 h-[2px] rounded-full bg-gradient-to-r from-violet via-primary to-cyan" />
           </div>
           <h1 className="text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.14] font-extrabold tracking-[-0.03em] text-navy">
             Launch Your Tech Career With Real-World Experience
@@ -101,7 +101,7 @@ export function InternshipTracksSection() {
             const Icon = trackIcons[track.icon];
             return (
               <Card key={track.id} interactive padding="lg">
-                <div className="w-[52px] h-[52px] rounded-[15px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-4">
+                <div className="w-[52px] h-[52px] rounded-[15px] bg-icon-soft text-primary flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6" />
                 </div>
                 <h2 className="text-[19px] font-bold text-navy mb-2">
@@ -139,7 +139,7 @@ export function InternshipPerksSection() {
                 padding="md"
                 className="text-center"
               >
-                <div className="w-[52px] h-[52px] rounded-[15px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mx-auto mb-3.5">
+                <div className="w-[52px] h-[52px] rounded-[15px] bg-icon-soft text-primary flex items-center justify-center mx-auto mb-3.5">
                   <Icon className="w-6 h-6" />
                 </div>
                 <h3 className="text-[17px] font-bold text-navy">

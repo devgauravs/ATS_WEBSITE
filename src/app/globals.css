@@ -2,15 +2,17 @@
 
 :root {
   /* Brand Colors */
-  --ats-primary: #1769e8;
-  --ats-primary-dark: #1055c4;
-  --ats-primary-soft: #e8f2ff;
-  --ats-secondary: #16b8d4;
-  --ats-cyan: #16b8d4;
+  --ats-violet: #9d39ff;
+  --ats-violet-deep: #7c2ae8;
+  --ats-primary: #165bf1;
+  --ats-primary-dark: #1046c4;
+  --ats-primary-soft: #efeaff;
+  --ats-secondary: #00c2f3;
+  --ats-cyan: #00c2f3;
   --ats-navy: #10234b;
-  --ats-light-bg: #f0f7ff;
-  --ats-light-blue: #f0f7ff;
-  --ats-border: #e2ecf8;
+  --ats-light-bg: #f4f2ff;
+  --ats-light-blue: #f2f4ff;
+  --ats-border: #e2e4f8;
   --ats-muted: #64748b;
   --ats-muted-light: #94a3b8;
   --ats-surface: #ffffff;
@@ -24,14 +26,17 @@
 
   /* Shadows */
   --ats-shadow-card:
-    0 10px 30px -10px rgba(16, 35, 75, 0.08), 0 2px 8px rgba(23, 105, 232, 0.04);
+    0 10px 30px -10px rgba(16, 35, 75, 0.08),
+    0 2px 10px rgba(124, 42, 232, 0.05);
   --ats-shadow-card-hover:
-    0 18px 40px -12px rgba(23, 105, 232, 0.16),
-    0 4px 12px rgba(16, 35, 75, 0.06);
-  --ats-shadow-btn: 0 8px 20px -6px rgba(23, 105, 232, 0.45);
+    0 18px 40px -12px rgba(124, 42, 232, 0.16),
+    0 4px 14px rgba(0, 194, 243, 0.12);
+  --ats-shadow-btn: 0 10px 24px -6px rgba(91, 59, 245, 0.44);
 }
 
 @theme inline {
+  --color-violet: var(--ats-violet);
+  --color-violet-deep: var(--ats-violet-deep);
   --color-primary: var(--ats-primary);
   --color-primary-dark: var(--ats-primary-dark);
   --color-primary-soft: var(--ats-primary-soft);
@@ -81,34 +86,56 @@ body {
   box-shadow: var(--ats-shadow-btn);
 }
 
+.bg-brand-gradient {
+  background: linear-gradient(100deg, #7c2ae8 0%, #165bf1 55%, #00b8f0 100%);
+}
+
+.bg-brand-gradient-hover:hover {
+  background: linear-gradient(100deg, #6920cc 0%, #1046c4 55%, #009cd1 100%);
+}
+
+.bg-icon-soft {
+  background: linear-gradient(135deg, #f3ebff 0%, #e7f0ff 55%, #e1faff 100%);
+}
+
 .hero-bg {
   background:
     radial-gradient(
-      620px 420px at 80% 42%,
-      rgba(22, 184, 212, 0.12) 0%,
-      rgba(23, 105, 232, 0.08) 42%,
+      620px 420px at 82% 40%,
+      rgba(0, 213, 253, 0.14) 0%,
+      rgba(22, 91, 241, 0.09) 42%,
       transparent 72%
     ),
     radial-gradient(
+      520px 380px at 74% 12%,
+      rgba(157, 57, 255, 0.11) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
       500px 360px at 14% 18%,
-      rgba(23, 105, 232, 0.07) 0%,
+      rgba(157, 57, 255, 0.05) 0%,
       transparent 70%
     ),
-    linear-gradient(180deg, #f8fbff 0%, #eef5ff 65%, #f6faff 100%);
+    linear-gradient(180deg, #fcfbff 0%, #f1f0ff 58%, #f1f9ff 100%);
 }
 
 .why-bg {
   background:
     radial-gradient(
-      640px 300px at 72% 55%,
-      rgba(23, 105, 232, 0.08) 0%,
+      560px 320px at 18% 25%,
+      rgba(157, 57, 255, 0.08) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      640px 300px at 78% 60%,
+      rgba(0, 213, 253, 0.1) 0%,
       transparent 72%
     ),
-    linear-gradient(180deg, #f5f9ff 0%, #edf4fe 100%);
+    linear-gradient(180deg, #f7f4ff 0%, #edf6ff 100%);
 }
 
 .cta-gradient {
-  background: linear-gradient(98deg, #0e47ad 0%, #1769e8 52%, #16b8d4 100%);
+  background: linear-gradient(100deg, #7c2ae8 0%, #165bf1 52%, #00b8f0 100%);
 }
 
 /* Smooth GPU-accelerated animations */

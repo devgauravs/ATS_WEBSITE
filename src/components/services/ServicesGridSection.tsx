@@ -40,7 +40,7 @@ export function ServicesGridSection() {
                   className="h-full flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-[52px] h-[52px] rounded-[15px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-4">
+                    <div className="w-[52px] h-[52px] rounded-[15px] bg-icon-soft text-primary flex items-center justify-center mb-4">
                       <Icon className="w-6 h-6" />
                     </div>
                     <h2 className="text-[20px] font-bold text-navy mb-2">

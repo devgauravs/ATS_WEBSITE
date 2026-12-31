@@ -25,7 +25,7 @@ export default function ContactPage() {
         <Container className="grid grid-cols-1 lg:grid-cols-[0.88fr_1.12fr] gap-8 items-start">
           <div className="flex flex-col gap-4">
             <Card padding="md">
-              <div className="w-12 h-12 rounded-[14px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-3.5">
+              <div className="w-12 h-12 rounded-[14px] bg-icon-soft text-primary flex items-center justify-center mb-3.5">
                 <Mail className="w-5 h-5" />
               </div>
               <h2 className="text-[17px] font-bold text-navy">Email Us</h2>
@@ -47,7 +47,7 @@ export default function ContactPage() {
             </Card>
 
             <Card padding="md">
-              <div className="w-12 h-12 rounded-[14px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-3.5">
+              <div className="w-12 h-12 rounded-[14px] bg-icon-soft text-primary flex items-center justify-center mb-3.5">
                 <Phone className="w-5 h-5" />
               </div>
               <h2 className="text-[17px] font-bold text-navy">Call Us</h2>
@@ -61,7 +61,7 @@ export default function ContactPage() {
             </Card>
 
             <Card padding="md">
-              <div className="w-12 h-12 rounded-[14px] bg-gradient-to-br from-[#E8F2FF] to-[#D9EEFF] text-primary flex items-center justify-center mb-3.5">
+              <div className="w-12 h-12 rounded-[14px] bg-icon-soft text-primary flex items-center justify-center mb-3.5">
                 <MapPin className="w-5 h-5" />
               </div>
               <h2 className="text-[17px] font-bold text-navy">
@@ -81,7 +81,7 @@ export default function ContactPage() {
         <Container>
           <Card
             padding="lg"
-            className="h-[220px] sm:h-[240px] bg-gradient-to-br from-[#EBF4FF] to-[#E0F2FE] flex flex-col items-center justify-center text-center"
+            className="h-[220px] sm:h-[240px] bg-gradient-to-br from-[#F3EBFF] via-[#EEF4FF] to-[#E1FAFF] flex flex-col items-center justify-center text-center"
           >
             <div className="w-12 h-12 rounded-[14px] bg-white text-primary flex items-center justify-center mb-3 shadow-sm">
               <MapPin className="w-5 h-5" />

@@ -55,7 +55,7 @@ export function Navbar({ pathname }: NavbarProps) {
                     )}
                   />
                   {active && (
-                    <span className="absolute left-0 right-0 -bottom-0.5 h-[2.5px] rounded-full bg-primary" />
+                    <span className="absolute left-0 right-0 -bottom-0.5 h-[2.5px] rounded-full bg-brand-gradient" />
                   )}
                 </Link>
 
@@ -98,7 +98,7 @@ export function Navbar({ pathname }: NavbarProps) {
               >
                 {item.label}
                 {active && (
-                  <span className="absolute left-0 right-0 -bottom-0.5 h-[2.5px] rounded-full bg-primary" />
+                  <span className="absolute left-0 right-0 -bottom-0.5 h-[2.5px] rounded-full bg-brand-gradient" />
                 )}
               </Link>
             </li>

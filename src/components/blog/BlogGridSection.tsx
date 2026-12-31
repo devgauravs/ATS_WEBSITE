@@ -36,8 +36,8 @@ export function BlogGridSection() {
                 className={cn(
                   "px-4 py-2 rounded-full text-[13px] font-semibold border transition-all cursor-pointer",
                   isActive
-                    ? "bg-primary text-white border-primary shadow-ats-btn"
-                    : "bg-white text-muted border-border-soft hover:border-primary/40 hover:text-primary"
+                    ? "bg-brand-gradient text-white border-transparent shadow-ats-btn"
+                    : "bg-white text-muted border-border-soft hover:border-violet-deep/40 hover:text-primary"
                 )}
               >
                 {category.label}
@@ -106,7 +106,7 @@ export function BlogGridSection() {
                 <h3 className="text-[17px] leading-[1.38] font-bold text-navy mb-3 flex-1">
                   {post.title}
                 </h3>
-                <div className="flex items-center justify-between text-[12px] text-muted border-t border-[#EEF4FC] pt-2.5">
+                <div className="flex items-center justify-between text-[12px] text-muted border-t border-border-soft pt-2.5">
                   <span>{post.date}</span>
                   <Link
                     href="/contact"

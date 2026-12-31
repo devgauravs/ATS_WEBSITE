@@ -26,7 +26,7 @@ export function Card({
       className={cn(
         "bg-white border border-border-soft rounded-[20px] shadow-ats-card",
         interactive &&
-          "transition-all duration-200 hover:-translate-y-1 hover:shadow-ats-card-hover hover:border-[#B8D4FA]",
+          "transition-all duration-200 hover:-translate-y-1 hover:shadow-ats-card-hover hover:border-[#C9C5F8]",
         paddingClasses[padding],
         className
       )}

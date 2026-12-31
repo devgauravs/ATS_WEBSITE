@@ -75,8 +75,8 @@ export function QuoteForm() {
                   className={cn(
                     "px-4 py-2 rounded-full text-[13px] font-semibold border transition-all cursor-pointer",
                     active
-                      ? "bg-primary text-white border-primary shadow-ats-btn"
-                      : "bg-white text-muted border-border-soft hover:border-primary/40 hover:text-primary"
+                      ? "bg-brand-gradient text-white border-transparent shadow-ats-btn"
+                      : "bg-white text-muted border-border-soft hover:border-violet-deep/40 hover:text-primary"
                   )}
                 >
                   {active ? `✓ ${service}` : service}
@@ -104,8 +104,8 @@ export function QuoteForm() {
                   className={cn(
                     "px-4 py-2 rounded-full text-[13px] font-semibold border transition-all cursor-pointer",
                     active
-                      ? "bg-primary text-white border-primary shadow-ats-btn"
-                      : "bg-white text-muted border-border-soft hover:border-primary/40 hover:text-primary"
+                      ? "bg-brand-gradient text-white border-transparent shadow-ats-btn"
+                      : "bg-white text-muted border-border-soft hover:border-violet-deep/40 hover:text-primary"
                   )}
                 >
                   {budget}
