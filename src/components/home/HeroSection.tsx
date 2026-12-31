@@ -11,7 +11,7 @@ export function HeroSection() {
       <Container className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.04fr_0.96fr] items-center gap-11">
         <div>
           <h1 className="animate-fade-up text-[36px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-extrabold tracking-[-0.03em] text-navy max-w-[560px]">
-            Build Digitalsssss Products That Move Your Business Forward
+            Build Digital Products That Move Your Business Forward
           </h1>
           <p
             style={{ animationDelay: "100ms" }}
