@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SocialIconPills } from "@/components/shared";
 import { Button } from "@/components/ui";
 import { NAV_LINKS } from "@/lib/site-config";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
@@ -69,6 +70,12 @@ export function MobileNavigation({ pathname }: MobileNavigationProps) {
       >
         Get a Quote
       </Button>
+      <div className="mt-5 pt-4 border-t border-border-soft">
+        <p className="text-[12px] font-bold uppercase tracking-[0.06em] text-muted mb-2.5">
+          Connect With Us
+        </p>
+        <SocialIconPills onSelect={closeMenu} />
+      </div>
     </div>
   );
 }

@@ -11,6 +11,8 @@ export const SITE_CONFIG = {
   fullAddress:
     "Plot No. D-160, Ground Floor, Phase-8, Industrial Area, Sector 73, Sahibzada Ajit Singh Nagar (Mohali), Punjab 160071, India",
   socials: {
+    upwork: "https://www.upwork.com/agencies/1240171266135953408/",
+    whatsapp: "https://wa.link/nd4o1b",
     linkedin: "https://www.linkedin.com/company/arthtechsupports/",
     instagram: "https://www.instagram.com/arthtechsupports/",
     facebook: "https://www.facebook.com/arthtechsupports",

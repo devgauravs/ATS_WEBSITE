@@ -12,9 +12,18 @@ const inter = Inter({
 
 export const metadata = defaultMetadata;
 
+const themeInitScript = `try{if(localStorage.getItem("ats-theme")==="dark"){document.documentElement.classList.add("dark")}}catch(e){}`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${inter.variable} h-full antialiased`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className="min-h-full flex flex-col font-sans text-navy bg-white">
         <AppProviders>{children}</AppProviders>
       </body>

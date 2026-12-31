@@ -1,0 +1,259 @@
+/* Dark mode overrides — strictly scoped under html.dark so light mode is 100% untouched */
+
+html.dark {
+  color-scheme: dark;
+  --ats-violet: #a86bff;
+  --ats-violet-deep: #8d48ec;
+  --ats-primary: #7aa2ff;
+  --ats-primary-dark: #5c88ff;
+  --ats-primary-soft: rgba(141, 72, 236, 0.22);
+  --ats-secondary: #6cbdf0;
+  --ats-cyan: #6cbdf0;
+  --ats-navy: #f5f2ff;
+  --ats-navy-light: #e5dfff;
+  --ats-light-bg: #150341;
+  --ats-light-blue: #1f0858;
+  --ats-border: rgba(164, 138, 255, 0.24);
+  --ats-muted: #c2b8e6;
+  --ats-muted-light: #9387c2;
+  --ats-surface: #0c0129;
+  --ats-shadow-card:
+    0 14px 36px -12px rgba(4, 0, 20, 0.65), 0 2px 14px rgba(107, 78, 255, 0.14);
+  --ats-shadow-card-hover:
+    0 20px 44px -12px rgba(56, 24, 161, 0.55),
+    0 4px 18px rgba(141, 72, 236, 0.28);
+  --ats-shadow-btn: 0 12px 26px -6px rgba(141, 72, 236, 0.5);
+}
+
+html.dark body {
+  background: #0c0129;
+  color: #f5f2ff;
+}
+
+/* Header & Navigation */
+html.dark header {
+  background: rgba(12, 1, 41, 0.86);
+  border-bottom-color: rgba(164, 138, 255, 0.18);
+}
+
+html.dark .ats-header-logo {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 12px;
+  padding: 4px 10px;
+  box-shadow: 0 6px 20px -6px rgba(141, 72, 236, 0.45);
+}
+
+html.dark header nav a {
+  color: #ddd6ff;
+}
+
+html.dark header nav a:hover {
+  color: #ffffff;
+}
+
+/* Theme toggle button */
+html.dark .ats-theme-toggle {
+  background: rgba(31, 8, 88, 0.85);
+  border-color: rgba(164, 138, 255, 0.34);
+  color: #fde68a;
+}
+
+html.dark .ats-theme-toggle:hover {
+  background: rgba(56, 24, 161, 0.85);
+  border-color: rgba(196, 176, 255, 0.55);
+}
+
+/* Social Icon trigger stays crisp & high-contrast in dark mode */
+html.dark .ats-social-trigger {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(196, 176, 255, 0.3);
+  color: #ffffff;
+}
+
+html.dark .ats-social-trigger:hover {
+  background: rgba(141, 72, 236, 0.45);
+}
+
+/* Hero & Section Backgrounds (matched to reference dark mode photo) */
+html.dark .hero-bg {
+  background:
+    linear-gradient(rgba(164, 138, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(164, 138, 255, 0.045) 1px, transparent 1px),
+    radial-gradient(
+      68% 48% at 50% 96%,
+      rgba(74, 35, 202, 0.72) 0%,
+      rgba(56, 24, 161, 0.42) 38%,
+      transparent 74%
+    ),
+    radial-gradient(
+      52% 46% at 82% 28%,
+      rgba(141, 72, 236, 0.22) 0%,
+      transparent 70%
+    ),
+    linear-gradient(180deg, #0c0129 0%, #150341 52%, #1d085c 86%, #13043a 100%);
+  background-size:
+    44px 44px,
+    44px 44px,
+    auto,
+    auto,
+    auto;
+  border-bottom: 1px solid rgba(164, 138, 255, 0.18);
+}
+
+html.dark .why-bg {
+  background:
+    radial-gradient(
+      560px 320px at 18% 25%,
+      rgba(141, 72, 236, 0.22) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      640px 300px at 78% 65%,
+      rgba(70, 112, 224, 0.24) 0%,
+      transparent 72%
+    ),
+    linear-gradient(180deg, #110336 0%, #1a074c 52%, #110336 100%);
+}
+
+html.dark .bg-icon-soft {
+  background: linear-gradient(
+    135deg,
+    rgba(141, 72, 236, 0.3) 0%,
+    rgba(70, 112, 224, 0.24) 55%,
+    rgba(108, 189, 240, 0.2) 100%
+  );
+  color: #c4b5fd;
+}
+
+/* White & light section surfaces */
+html.dark section.bg-white,
+html.dark [class*="from-white"][class*="to-[#F9F8FF]"],
+html.dark [class*="from-white"][class*="to-[#F6F4FF]"],
+html.dark [class*="from-[#FAF8FF]"][class*="to-white"] {
+  background: linear-gradient(180deg, #0f0230 0%, #15043e 100%);
+}
+
+html.dark .bg-white:not(.ats-btn-white):not(.ats-theme-toggle),
+html.dark .bg-white\/98,
+html.dark .bg-white\/95,
+html.dark .bg-white\/92,
+html.dark .bg-white\/88 {
+  background-color: rgba(25, 7, 74, 0.88);
+}
+
+html.dark .border-white,
+html.dark .border-white\/95 {
+  border-color: rgba(164, 138, 255, 0.24);
+}
+
+html.dark [class*="bg-gradient-to-b"][class*="from-[#FAF8FF]"],
+html.dark [class*="bg-gradient-to-br"][class*="from-[#F3EBFF]"],
+html.dark [class*="bg-gradient-to-br"][class*="from-[#EBF4FF]"] {
+  background: linear-gradient(
+    145deg,
+    rgba(31, 8, 88, 0.92) 0%,
+    rgba(21, 5, 65, 0.92) 100%
+  );
+}
+
+/* Cards & inputs */
+html.dark .shadow-ats-card {
+  border-color: rgba(164, 138, 255, 0.24);
+}
+
+html.dark .shadow-ats-card-hover:hover,
+html.dark .hover\:shadow-ats-card-hover:hover {
+  border-color: rgba(168, 107, 255, 0.55);
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #120436 !important;
+  color: #f5f2ff !important;
+  border-color: rgba(164, 138, 255, 0.28) !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #9387c2 !important;
+}
+
+/* Text legibility */
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+  color: #cfc6ee;
+}
+
+html.dark .bg-slate-100 {
+  background-color: rgba(164, 138, 255, 0.14);
+  border-color: rgba(164, 138, 255, 0.24);
+  color: #ddd6ff;
+}
+
+html.dark .bg-\[\#ECFEFF\] {
+  background-color: rgba(108, 189, 240, 0.16);
+  border-color: rgba(108, 189, 240, 0.34);
+  color: #9ad8fb;
+}
+
+/* White CTA button stays crisp white with dark text like reference photo */
+html.dark .ats-btn-white {
+  background-color: #ffffff;
+  color: #131827;
+  box-shadow: 0 10px 24px -6px rgba(141, 72, 236, 0.35);
+}
+
+html.dark .ats-btn-white:hover {
+  background-color: #f3efff;
+}
+
+html.dark .ats-btn-secondary {
+  background-color: rgba(31, 8, 88, 0.72);
+  color: #e9dfff;
+  border-color: rgba(168, 107, 255, 0.55);
+}
+
+html.dark .ats-btn-secondary:hover {
+  background-color: rgba(56, 24, 161, 0.8);
+  border-color: #c4b5fd;
+}
+
+/* Footer */
+html.dark footer {
+  background: #08011c;
+  border-top: 1px solid rgba(164, 138, 255, 0.18);
+}
+
+html.dark footer > div > div > div:first-child > a {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 12px;
+  padding: 6px 12px;
+  box-shadow: 0 6px 20px -6px rgba(141, 72, 236, 0.4);
+}
+
+/* Keep hero GIF frame softly tinted on dark indigo */
+html.dark #hero .bg-\[\#F4F2FF\] {
+  background-color: #1a074c;
+  border-color: rgba(164, 138, 255, 0.32);
+  box-shadow: 0 28px 70px -20px rgba(74, 35, 202, 0.65);
+}
+
+/* Keep portfolio metric pills readable on images */
+html.dark #portfolio span.bg-white\/95,
+html.dark main span.bg-white\/95 {
+  background-color: rgba(19, 4, 58, 0.92);
+  color: #c4b5fd;
+  border-color: rgba(164, 138, 255, 0.35);
+}
+
+/* Modal & Mobile drawer */
+html.dark header .lg\:hidden.absolute {
+  background-color: rgba(15, 3, 48, 0.98);
+  border-bottom-color: rgba(164, 138, 255, 0.22);
+}
+
+html.dark .bg-white.border.border-border-soft.rounded-\[14px\] {
+  background-color: rgba(21, 5, 65, 0.98);
+  border-color: rgba(164, 138, 255, 0.26);
+}

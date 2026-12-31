@@ -6,6 +6,7 @@ import { Menu, X } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { MobileNavigation } from "@/components/layout/MobileNavigation";
 import { Navbar } from "@/components/layout/Navbar";
+import { SocialIconMenu, ThemeToggle } from "@/components/shared";
 import { Button, Container } from "@/components/ui";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { closeTransientMenus, toggleMobileMenu } from "@/store/slices/uiSlice";
@@ -18,7 +19,11 @@ function HeaderControls({ pathname }: { pathname: string | null }) {
     <>
       <Navbar pathname={pathname} />
 
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-2.5 sm:gap-3">
+        <ThemeToggle />
+
+        <SocialIconMenu className="hidden sm:block" />
+
         <Button
           href="/quote"
           size="sm"

@@ -26,7 +26,7 @@ export function Navbar({ pathname }: NavbarProps) {
 
   return (
     <nav aria-label="Primary navigation" className="hidden lg:block">
-      <ul className="flex items-center gap-7 list-none">
+      <ul className="flex items-center gap-3.5 xl:gap-5 list-none">
         {NAV_LINKS.map((item) => {
           const active = isActive(item.href);
 

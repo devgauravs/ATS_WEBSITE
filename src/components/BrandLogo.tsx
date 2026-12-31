@@ -9,7 +9,11 @@ export function BrandLogo({ idSuffix = "main" }: BrandLogoProps) {
   return (
     <Link
       href="/"
-      className="inline-flex items-center shrink-0"
+      className={
+        idSuffix === "header"
+          ? "ats-header-logo inline-flex items-center shrink-0 transition-all"
+          : "inline-flex items-center shrink-0"
+      }
       aria-label="Arthtech Supports Home"
     >
       <Image
