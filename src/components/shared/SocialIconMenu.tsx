@@ -67,16 +67,17 @@ export function SocialIconMenu({ className }: { className?: string }) {
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
-        className="ats-social-trigger ats-btn-fx ats-btn-shine ats-btn-glow h-10 px-4 rounded-full bg-[#13054E] hover:bg-[#1E0970] text-white text-[13.5px] font-semibold whitespace-nowrap inline-flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(19,5,78,0.42)] cursor-pointer"
+        className="ats-social-trigger ats-btn-fx ats-btn-shine ats-btn-glow h-9 xl:h-10 px-3 xl:px-4 shrink-0 rounded-full bg-[#13054E] hover:bg-[#1E0970] text-white text-[12.5px] xl:text-[13.5px] font-semibold whitespace-nowrap inline-flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(19,5,78,0.42)] cursor-pointer"
       >
-        Social Icon
+        <span className="xl:hidden">Social</span>
+        <span className="hidden xl:inline">Social Icon</span>
       </button>
 
       <div
         role="menu"
         aria-label="Social links"
         className={cn(
-          "absolute top-full right-0 pt-2.5 flex flex-col items-end gap-2 z-50 transition-all duration-150",
+          "absolute top-full right-0 pt-2.5 flex flex-col items-end gap-2 max-w-[calc(100vw-24px)] z-50 transition-all duration-150",
           open
             ? "opacity-100 translate-y-0 pointer-events-auto"
             : "opacity-0 -translate-y-1.5 pointer-events-none"

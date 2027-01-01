@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Loading from "@/app/loading";
+import { PageSkeleton } from "@/components/layout/PageSkeleton";
 import { CtaBannerSection } from "@/components/home";
 import {
   ServiceDetailHero,
@@ -59,7 +59,7 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
 
 export default function ServiceDetailPage({ params }: ServicePageProps) {
   return (
-    <Suspense fallback={<Loading />}>
+    <Suspense fallback={<PageSkeleton variant="services" />}>
       <ServiceDetailContent params={params} />
     </Suspense>
   );

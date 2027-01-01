@@ -25,16 +25,16 @@ export function Navbar({ pathname }: NavbarProps) {
   };
 
   return (
-    <nav aria-label="Primary navigation" className="hidden lg:block">
-      <ul className="flex items-center gap-1.5 xl:gap-3 list-none">
+    <nav aria-label="Primary navigation" className="hidden lg:block min-w-0">
+      <ul className="flex items-center gap-1 xl:gap-2.5 2xl:gap-3.5 list-none">
         {NAV_LINKS.map((item) => {
           const active = isActive(item.href);
           const linkBase =
-            "group relative inline-flex items-center gap-1 py-2 px-3 rounded-full text-[14.5px] whitespace-nowrap transition-all duration-250 hover:-translate-y-0.5 hover:bg-light-blue/75";
+            "group relative inline-flex items-center gap-1 py-2 px-2.5 xl:px-3 rounded-full text-[13.5px] xl:text-[14.5px] whitespace-nowrap transition-all duration-250 hover:-translate-y-0.5 hover:bg-light-blue/75";
           const underline = (isLinkActive: boolean) => (
             <span
               className={cn(
-                "pointer-events-none absolute left-3 right-3 bottom-0.5 h-[2.5px] rounded-full bg-brand-gradient origin-left transition-transform duration-300 ease-out",
+                "pointer-events-none absolute left-2.5 xl:left-3 right-2.5 xl:right-3 bottom-0.5 h-[2.5px] rounded-full bg-brand-gradient origin-left transition-transform duration-300 ease-out",
                 isLinkActive
                   ? "scale-x-100"
                   : "scale-x-0 group-hover:scale-x-100"
@@ -52,6 +52,7 @@ export function Navbar({ pathname }: NavbarProps) {
               >
                 <Link
                   href={item.href}
+                  prefetch
                   className={cn(
                     linkBase,
                     active
@@ -82,6 +83,7 @@ export function Navbar({ pathname }: NavbarProps) {
                       <Link
                         key={child.href}
                         href={child.href}
+                        prefetch
                         onClick={() => dispatch(setServicesDropdownOpen(false))}
                         className="flex items-center gap-2.5 px-3 py-2.5 rounded-[9px] text-[13.5px] font-medium text-navy hover:bg-light-blue hover:text-primary hover:translate-x-1 transition-all duration-200"
                       >
@@ -99,6 +101,7 @@ export function Navbar({ pathname }: NavbarProps) {
             <li key={item.href}>
               <Link
                 href={item.href}
+                prefetch
                 className={cn(
                   linkBase,
                   active

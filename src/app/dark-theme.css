@@ -36,14 +36,17 @@ html.dark header {
   box-shadow: 0 8px 28px -18px rgba(2, 6, 23, 0.75);
 }
 
-html.dark .ats-header-logo {
+html.dark .ats-header-logo,
+html.dark .ats-footer-logo {
   background: transparent;
   padding: 0;
+  border-radius: 0;
   box-shadow: none;
 }
 
-html.dark .ats-header-logo img {
-  mix-blend-mode: lighten;
+html.dark .ats-header-logo img,
+html.dark .ats-footer-logo img {
+  mix-blend-mode: normal;
   filter: none;
 }
 
@@ -57,8 +60,8 @@ html.dark header nav a:hover {
 }
 
 html.dark header nav a.font-semibold {
-  color: #f8fafc;
-  background-color: rgba(59, 130, 246, 0.16);
+  color: #60a5fa;
+  background-color: transparent;
 }
 
 /* Social Icon trigger stays crisp & high-contrast in dark mode */
@@ -76,43 +79,33 @@ html.dark .ats-social-trigger:hover {
 /* Hero & Section Backgrounds (matte slate-navy with subtle ambient glow) */
 html.dark .hero-bg {
   background:
-    radial-gradient(
-      620px 420px at 80% 34%,
+    radial-gradient(620px 420px at 80% 34%,
       rgba(59, 130, 246, 0.14) 0%,
       rgba(99, 102, 241, 0.08) 44%,
-      transparent 74%
-    ),
-    radial-gradient(
-      520px 360px at 14% 16%,
+      transparent 74%),
+    radial-gradient(520px 360px at 14% 16%,
       rgba(45, 212, 191, 0.08) 0%,
-      transparent 70%
-    ),
+      transparent 70%),
     linear-gradient(180deg, #0b111e 0%, #0f172a 58%, #0b111e 100%);
   border-bottom: 1px solid rgba(148, 163, 184, 0.12);
 }
 
 html.dark .why-bg {
   background:
-    radial-gradient(
-      560px 320px at 18% 25%,
+    radial-gradient(560px 320px at 18% 25%,
       rgba(99, 102, 241, 0.1) 0%,
-      transparent 70%
-    ),
-    radial-gradient(
-      640px 300px at 78% 65%,
+      transparent 70%),
+    radial-gradient(640px 300px at 78% 65%,
       rgba(45, 212, 191, 0.08) 0%,
-      transparent 72%
-    ),
+      transparent 72%),
     linear-gradient(180deg, #0e1626 0%, #111b2e 52%, #0e1626 100%);
 }
 
 html.dark .bg-icon-soft {
-  background: linear-gradient(
-    135deg,
-    rgba(59, 130, 246, 0.22) 0%,
-    rgba(99, 102, 241, 0.2) 55%,
-    rgba(45, 212, 191, 0.16) 100%
-  );
+  background: linear-gradient(135deg,
+      rgba(59, 130, 246, 0.22) 0%,
+      rgba(99, 102, 241, 0.2) 55%,
+      rgba(45, 212, 191, 0.16) 100%);
   color: #60a5fa;
 }
 
@@ -214,14 +207,15 @@ html.dark footer {
   border-top: 1px solid rgba(148, 163, 184, 0.14);
 }
 
-html.dark footer > div > div > div:first-child > a {
+html.dark footer>div>div>div:first-child>a {
   background: transparent;
   padding: 0;
+  border-radius: 0;
   box-shadow: none;
 }
 
-html.dark footer > div > div > div:first-child > a img {
-  mix-blend-mode: lighten;
+html.dark footer>div>div>div:first-child>a img {
+  mix-blend-mode: normal;
   filter: none;
 }
 
@@ -252,13 +246,11 @@ html.dark .bg-white.border.border-border-soft.rounded-\[14px\] {
 
 /* Animated headline gradient (sleek blue-indigo-teal like video charts) */
 html.dark .ats-hero-gradient-flow {
-  background: linear-gradient(
-    90deg,
-    #60a5fa 0%,
-    #818cf8 32%,
-    #2dd4bf 62%,
-    #60a5fa 100%
-  );
+  background: linear-gradient(90deg,
+      #60a5fa 0%,
+      #818cf8 32%,
+      #2dd4bf 62%,
+      #60a5fa 100%);
   background-size: 260% 100%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -296,4 +288,19 @@ html.dark .ats-infra-visual .text-emerald-600 {
 
 html.dark #process .ring-white {
   --tw-ring-color: #0f172a;
+}
+
+html.dark .ats-skeleton-overlay {
+  background: #0b111e;
+}
+
+html.dark .ats-skeleton-card {
+  background: #141c2d;
+  border-color: rgba(148, 163, 184, 0.16);
+  box-shadow: 0 14px 36px -14px rgba(2, 6, 23, 0.65);
+}
+
+html.dark .ats-skeleton-bar {
+  background: linear-gradient(90deg, #1b263b 25%, #263550 50%, #1b263b 75%);
+  background-size: 200% 100%;
 }
